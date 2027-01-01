@@ -381,6 +381,14 @@ def draw_page(c, pn, L, T, parts):
         p.drawOn(c, cap['x0'], H - cap['top'] - h + size * 0.2)
     draw_cells(c, info, T, pn)
     for o in T.get('_over', {}).get(str(pn), []):      # labels inside raster figures: cover the old text and write the translation
+        if isinstance(o, dict):         # {"box": [x0, top, x1, bottom], "t": text, "bg": rgb, "color": rgb, "size": pt, "bold": 1, "rot": 90}
+            x0, y0, x1, y1 = o['box']; ls = o['t'].split('\n'); sz = o.get('size', 7.5); fn = D['heading_font'] + ('-B' if o.get('bold') else '')
+            c.setFillColorRGB(*o.get('bg', (1, 1, 1))); c.rect(x0, H - y1, x1 - x0, y1 - y0, stroke=0, fill=1); c.setFillColorRGB(*o.get('color', (0, 0, 0)))
+            long_ = (y1 - y0) if o.get('rot') else (x1 - x0)
+            while max(pdfmetrics.stringWidth(l, fn, sz) for l in ls) > long_ * (1.25 if o.get('rot') else .98) and sz > 4.5: sz -= .1
+            c.saveState(); c.translate((x0 + x1) / 2, H - (y0 + y1) / 2); c.rotate(o.get('rot', 0)); c.setFont(fn, sz)
+            for n_, l in enumerate(ls): c.drawCentredString(0, (len(ls) / 2 - n_ - .5) * sz * 1.22 - sz * .34, l)
+            c.restoreState(); continue
         x0, y0, x1, y1, tr = o[:5]; al = o[5] if len(o) > 5 else 'left'; bg = o[6] if len(o) > 6 else (1, 1, 1)
         ls = tr.split('\n'); lh = (y1 - y0) / len(ls); sz = min(8.2, max(6.5, lh * .98)) ; fn = D['heading_font']
         if len(o) > 7: sz = o[7]; fn += '-B'          # larger bold label
