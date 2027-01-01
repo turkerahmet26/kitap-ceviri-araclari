@@ -70,4 +70,6 @@ Kitabın kısaltma listesi (s. xv):
 
 ## Kullanım günlüğü
 - 2026-11-16: başlangıç oturum %0, haftalık %0 (kullanıcı "0" yazdı).
-- 2026-11-16: Bölüm 1–15 (PDF s. 13–165) çevrildi; bölüm başına 1 alt ajan (~100–165k token), toplam ≈ 2,6M token. Kullanıcı isteğiyle durduruldu. Sonraki: Bölüm 16 (PDF s. 166–179). Düzen: layout3.py (çerçeve başına ölçek, numaralı madde birleştirme).
+- 2026-11-16: Bölüm 1–15 (PDF s. 13–165) çevrildi; bölüm başına 1 alt ajan (~100–165k token), toplam ≈ 2,6M token. Kullanıcı isteğiyle durduruldu. Bölüm 16 ve sonrası aşağıda. Düzen: layout3.py (çerçeve başına ölçek, numaralı madde birleştirme).
+- 2026-11-17: Bölüm 16–20 çevrildi; 5 saatlik kullanım sınırına ulaşıldı (sıfırlanma 00:20). Sonraki: Bölüm 21 (PDF s. 233).
+- 2026-11-17: Bölüm 16–32 çevrildi; KİTAP TAMAMLANDI (Bölüm 1–32, PDF s. 13–484). Birleşik PDF: LowerExtremity_TamKitap_TR.pdf.
