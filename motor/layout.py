@@ -510,6 +510,7 @@ def main(pdf, layout, trf, out):
         buf = io.BytesIO()
         c = canvas.Canvas(buf, pagesize=(info['w'], info['h']))
         for fx in info.get('fixed', []):
+            if any(r_[0] - 1 <= fx['x0'] <= r_[3] + 4 and r_[2] - 1 <= fx['top'] < r_[4] - 3 for r_ in refs): continue
             for ln in fx['lines']:
                 x, y = ln['pos']
                 if any(abs(sy - y) < 0.8 and sx - 1 <= x < se - 0.5 for sy, sx, se in st[pn]['spans']):
