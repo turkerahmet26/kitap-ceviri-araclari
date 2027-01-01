@@ -27,7 +27,7 @@
    "target": "kapsül kontraktürü",
    "category": "medical",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "implant malposition",
@@ -41,7 +41,7 @@
    "target": "dalgalanma",
    "category": "medical",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı: bölümde ilk geçişte \"dalgalanma (rippling)\""
   },
   {
    "source": "wrinkling",
@@ -73,10 +73,10 @@
   },
   {
    "source": "footprint",
-   "target": "taban izi",
+   "target": "meme tabanı",
    "category": "anatomy",
    "aliases": [],
-   "notes": "uncertain"
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "upper pole",
@@ -97,7 +97,7 @@
    "target": "inframamaryan sulkus",
    "category": "anatomy",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "nipple areola complex",
@@ -153,14 +153,14 @@
    "target": "düz implant",
    "category": "implant",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı: ilk geçişte \"düz (düz yüzeyli, smooth)\""
   },
   {
    "source": "textured implant",
    "target": "pürtüklü implant",
    "category": "implant",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı: ilk geçişte \"pürtüklü (tekstüre, textured)\""
   },
   {
    "source": "microtextured / macrotextured",
@@ -248,17 +248,17 @@
   },
   {
    "source": "sizer",
-   "target": "ölçü protezi",
+   "target": "sizer",
    "category": "implant",
    "aliases": [],
-   "notes": "uncertain"
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "tissue expander",
-   "target": "doku genişletici",
+   "target": "doku ekspanderi",
    "category": "implant",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "controlled tissue expansion",
@@ -325,10 +325,10 @@
   },
   {
    "source": "double-bubble deformity",
-   "target": "çift balon deformitesi",
+   "target": "double-bubble deformitesi",
    "category": "medical",
    "aliases": [],
-   "notes": "uncertain"
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "animation deformity",
@@ -346,10 +346,10 @@
   },
   {
    "source": "bottoming out",
-   "target": "aşağı çökme",
+   "target": "bottoming out",
    "category": "medical",
    "aliases": [],
-   "notes": "uncertain"
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "symmastia",
@@ -433,7 +433,7 @@
    "target": "deri zarfı",
    "category": "anatomy",
    "aliases": [],
-   "notes": ""
+   "notes": "kullanıcı onayı"
   },
   {
    "source": "soft tissue envelope",
@@ -502,6 +502,62 @@
    "source": "Synopsis",
    "target": "Özet",
    "category": "heading",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "seroma",
+   "target": "seroma",
+   "category": "medical",
+   "aliases": [],
+   "notes": "kullanıcı onayı"
+  },
+  {
+   "source": "donor site",
+   "target": "donör alan",
+   "category": "medical",
+   "aliases": [],
+   "notes": "kullanıcı onayı"
+  },
+  {
+   "source": "fat grafting",
+   "target": "yağ grefti uygulaması",
+   "category": "medical",
+   "aliases": [],
+   "notes": "kullanıcı onayı"
+  },
+  {
+   "source": "breast mound",
+   "target": "meme tepesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "kullanıcı onayı"
+  },
+  {
+   "source": "nipple-sparing mastectomy",
+   "target": "meme başı koruyucu mastektomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "kullanıcı onayı"
+  },
+  {
+   "source": "inset",
+   "target": "flebin yerleştirilmesi (inset)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "kullanıcı onayı"
+  },
+  {
+   "source": "texture",
+   "target": "yüzey yapısı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "acellular dermal matrix",
+   "target": "aselüler dermal matriks",
+   "category": "medical",
    "aliases": [],
    "notes": ""
   }

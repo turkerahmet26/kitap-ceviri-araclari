@@ -117,10 +117,18 @@ def main(pdf_path, first, last, out):
         page = pdf.pages[pn - 1]
         W, H = float(page.width), float(page.height)
         words = page.extract_words(x_tolerance=1, extra_attrs=['fontname', 'size', 'non_stroking_color'], return_chars=True)
+        for ch in page.chars:            # bullet glyphs that the font maps to a blank
+            if P.get('bullet_fonts') and any(x in ch['fontname'] for x in P['bullet_fonts']) and ch['text'] in '\xa0 ':
+                words.append({'text': '■', 'x0': ch['x0'], 'x1': ch['x1'], 'top': ch['top'], 'bottom': ch['bottom'], 'fontname': ch['fontname'], 'size': ch['size'], 'non_stroking_color': ch['non_stroking_color'], 'chars': [ch]})
         opener = any(match(P['opener'], w) for w in words) if P.get('opener') else False
         pnum = [w for w in words if P.get('page_number') and match(P['page_number'], w)]
         C = P['columns']
-        off = C.get('odd_offset', 0.0) if opener or not pnum or pnum[-1]['x0'] > W / 2 else 0.0
+        oo = C.get('odd_offset', 0.0)
+        if opener or not pnum:          # no page number: take the side from the body text itself
+            bx = [w['x0'] for w in words if ROLE(w, opener) == 'body']
+            if bx: lo = min(bx); off = oo if lo > (C['x0'][1] if lo > C['split'] - 10 else C['x0'][0]) + oo / 2 else 0.0
+            else: off = oo
+        else: off = oo if pnum[-1]['x0'] > W / 2 else 0.0
         mid = C['split'] + off
         cx0 = [v + off for v in C['x0']]; cx1 = [v + off for v in C['x1']]
         for w in words:
@@ -151,6 +159,12 @@ def main(pdf_path, first, last, out):
                     'size': lw[0]['size'], 'font': FN(lw[0]), 'color': lw[0]['color'],
                     'text': clean(' '.join(x['text'] for x in lw)),
                     'parts': [{'color': x['color'], 't': x['text'], 'x0': x['x0'], 'x1': x['x1'], 'font': FN(x), 'size': x['size']} for x in lw]}
+        bodyw = [w for w in words if w['role'] == 'body']
+        marks = [m for m in words if m['role'] in ('bul', 'num') and any(abs(b['bottom'] - m['bottom']) < 5 and 0 < b['x0'] - m['x0'] < 24 for b in bodyw)]
+        for m in marks: m['role'] = 'mark'
+        for m in words:
+            if m['role'] == 'num': m['role'] = 'cell'
+        drawn += marks
         buls = [w for w in words if w['role'] == 'bul']
         drawn += buls
         for w in buls: info['bul'].append({'pos': first_pos(w), 'size': w['size'], 'color': w['color'], 'text': w['text']})
@@ -234,7 +248,7 @@ def main(pdf_path, first, last, out):
             best = None
             for c in cells:
                 same = (abs(x0 - c['x0']) < 2.5 or abs(x1 - c['lx1']) < 1.5 or abs((x0 + x1) / 2 - (c['lx0'] + c['lx1']) / 2) < 1.5)
-                if (-2.0 <= top - c['bottom'] < 4.0 and not isb(fr[0]) and same and not (has(FN(fr[0]), 'label_fonts') and fr[0]['text'][0].isupper()) and c['bold'] == BOLD(FN(fr[0]))
+                if (-2.0 <= top - c['bottom'] < 4.0 and not isb(fr[0]) and same and not (has(FN(fr[0]), 'label_fonts') and fr[0]['text'][0].isupper()) and not (c['bold'] != BOLD(FN(fr[0])) and len({BOLD(FN(w)) for f2 in c['lines'] for w in f2} | {BOLD(FN(w)) for w in fr}) == 2 and all(len({BOLD(FN(w)) for w in f2}) == 1 for f2 in c['lines'] + [fr]))
                         and abs(c['size'] - fr[0]['size']) < .3 and not fr[0]['text'].startswith('•')):
                     best = c
             if best: best['lines'].append(fr); best['bottom'] = bot; best['x1'] = max(best['x1'], x1); best['x0'] = min(best['x0'], x0); best['lx0'] = x0; best['lx1'] = x1
@@ -248,6 +262,14 @@ def main(pdf_path, first, last, out):
                 txt = seg if not txt else (txt + '\n' + seg if re.match(r'(•|–|_{2,}|\d+\.\s)', seg) else join_lines(txt, seg))
             txt = clean(txt) if '\n' not in txt else '\n'.join(clean(x) for x in txt.split('\n'))
             ws = [w for fr in c['lines'] for w in fr]
+            if len({BOLD(FN(w)) for w in ws}) == 2 and '\n' not in txt:
+                lead = []
+                for w in ws:
+                    if not BOLD(FN(w)): break
+                    lead.append(w['text'])
+                h = clean(' '.join(lead))
+                if h and txt.startswith(h): txt = '<b>' + h + '</b>' + txt[len(h):]
+                c['bold'] = False; c['font'] = FN(ws[-1])
             if LETTERS(txt) < 2:            # numbers, panel letters: keep source glyphs (redrawn only if their text op is removed)
                 info.setdefault('fixed', []).append({'x0': c['x0'], 'x1': c['x1'], 'top': c['top'], 'bottom': c['bottom'], 'size': c['size'],
                                       'font': c['font'], 'bold': c['bold'], 'color': c['color'], 'src': txt,
@@ -260,7 +282,7 @@ def main(pdf_path, first, last, out):
             if len(L0) > 1 and sp(L0) > 2.5: al = 'right' if sp(L1) < 1.5 else 'center'
             info['cells'].append({'id': f'p{pn}_c{k}', 'x0': c['x0'], 'x1': c['x1'], 'top': c['top'], 'bottom': c['bottom'],
                                   'size': c['size'], 'font': FN(max(ws, key=lambda w: len(w['text']))), 'bold': c['bold'], 'color': c['color'],
-                                  'nlines': len(c['lines']), 'align': al, 'src': txt})
+                                  'nlines': len(c['lines']), 'pos': sorted({(round(ch['matrix'][4], 1), round(ch['matrix'][5], 1)) for w in ws for ch in w['chars']}), 'align': al, 'src': txt})
             drawn += ws
         # ---- body + headings per column
         bw = [w for w in words if w['role'] in ('body', 'h2', 'h3', 'h4', 'h5')]
@@ -295,7 +317,8 @@ def main(pdf_path, first, last, out):
                 new_frame = prev is not None and l['fid'] != prev['fid']
                 gap = 0.0 if (prev is None or new_frame) else max(0.0, l['top'] - prev['bottom'] - 2.5)
                 indent = l['x0'] - c0
-                bullet = ws[0]['text'].startswith('•')
+                mk = next((m for m in marks if abs(m['bottom'] - l['bottom']) < 5 and 0 < ws[0]['x0'] - m['x0'] < 24), None)
+                bullet = mk is not None or ws[0]['text'].startswith('•')
                 role = l['role']
                 prevtxt = re.sub(r'<sup>[^<]*</sup>|<[^>]+>|\*\*', '', join_words(prev['words'])).rstrip() if prev else ''
                 prevfull = prev is not None and prev['x1'] >= prev['c1'] - 8
@@ -308,7 +331,7 @@ def main(pdf_path, first, last, out):
                 elif bullet:
                     text = text.lstrip('•').strip()
                     start = {'kind': 'li', 'indent': False}
-                elif cur and cur['kind'] == 'li' and 3 < indent < 18 and not new_frame:
+                elif cur and cur['kind'] == 'li' and abs(indent - cur.get('hang', 11)) < 3.5:
                     start = None
                 elif cur and cur['kind'] == 'li' and new_frame and indent > 3:
                     start = None
@@ -327,6 +350,9 @@ def main(pdf_path, first, last, out):
                 if start:
                     cur = {'id': f'i{len(items)+1:03d}', 'kind': start['kind'], 'indent': start['indent'], 'src': '', 'segs': []}
                     cur['gap'] = round(gap, 1)
+                    if cur['kind'] == 'li':
+                        cur['hang'] = round(indent, 1); cur['marker'] = mk['text'] if mk and re.match(r'[0-9A-Z]', mk['text']) else '•'
+                        cur['mx'] = round((mk['x0'] - c0) if mk else 0, 1)
                     items.append(cur)
                 cur['src'] = text if not cur['src'] else join_lines(cur['src'], text)
                 if not cur['segs'] or (cur['segs'][-1]['page'], cur['segs'][-1]['frame']) != (pn, l['frame']):
@@ -335,6 +361,12 @@ def main(pdf_path, first, last, out):
                     if cur['id'] not in info['items']: info['items'].append(cur['id'])
                 cur['segs'][-1]['letters'] += LETTERS(text)
                 prev = l
+        info['erase'] = []              # inline icons (e.g. the video symbol after "Video 3.1") that would float over reflowed text
+        for w in bw:
+            if re.match(r'\d+\.\d+[a-zA-Z]?$', w['text']):
+                for o in page.curves + page.rects:
+                    if 0 < o['x0'] - w['x1'] < 14 and abs(o['top'] - w['top']) < 9 and o['x1'] - o['x0'] < 13 and o['bottom'] - o['top'] < 13:
+                        info['erase'].append([round(o['x0'] - .6, 1), round(o['top'] - .6, 1), round(o['x1'] + .6, 1), round(o['bottom'] + .6, 1)])
         info['drop'] = sorted({(round(ch['matrix'][4], 1), round(ch['matrix'][5], 1)) for w in drawn for ch in w['chars']})
         pages[pn] = info
     for it in items:

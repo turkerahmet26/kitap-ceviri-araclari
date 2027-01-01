@@ -223,10 +223,13 @@ def flowables(frame, L, scale, parts, lf=1.0):
         if k == 'p': style = st['pi'] if (it['indent'] and first) else st['p']
         elif k == 'li': style = st['li'] if first else st['lic']
         else: style = st[k]
+        if k == 'li':
+            num = it.get('marker', '•') != '•'
+            style = ParagraphStyle('l2', parent=style, leftIndent=it.get('hang', 11), bulletIndent=it.get('mx', 0), bulletFontName=(D['heading_font'] + '-B') if num else 'Sym', bulletFontSize=frame['size'] * scale * (.95 if num else .7))
         if k in ('p', 'li', 'q') and si < len(it['segs']) - 1:
             style = ParagraphStyle('j', parent=style, justifyLastLine=1)
         para = Paragraph(hyphenate(esc(text)) if not k.startswith('h') else esc(text), style,
-                         bulletText='•' if (k == 'li' and first) else None)
+                         bulletText=(it.get('marker', '•') if it.get('marker', '•') != '•' else '■') if (k == 'li' and first) else None)
         para._gap = it['segs'][si]['gap'] * scale if first else 0
         para._kind = k
         para.spaceBefore = para._gap
@@ -326,7 +329,8 @@ def draw_cells(c, info, T, pn):
             st = ParagraphStyle('c', fontName=font, fontSize=size, leading=size * 1.14, alignment={'left': 0, 'center': 1, 'right': 2}[cell.get('align', 'left')], textColor=col)
             p = Paragraph(esc(tr, link=False), st)
             pw, ph = p.wrap(avail_w, 1000)
-            if ph <= avail_h + 0.5 or size < 5.2: break
+            widest = max([pdfmetrics.stringWidth(x, font, size) for x in re.sub(r'<[^>]+>|\*\*', '', tr).split()] or [0])
+            if (ph <= avail_h + 0.5 and widest <= avail_w) or size < 5.2: break
             size -= 0.15
         p.drawOn(c, x0, H - cell['top'] - ph + size * 0.18)
 
@@ -347,8 +351,9 @@ def draw_page(c, pn, L, T, parts):
         c.setFont('Sans', b['size'] * 1.1); c.setFillColor(CMYKColor(.85, .2, .05, .15) if b['text'] != '•' else cmyk(b['color'])); c.drawString(b['pos'][0], b['pos'][1], '•')
     if info['h1']:
         tr = T[f'p{pn}_h1'].split('\n')
+        ta = D['title_align'] if D['title_align'] != 'auto' else 'left' if min(l['x0'] for l in info['h1']) < info['cx0'][0] + 15 else 'right'
         for k, l in enumerate(info['h1']):
-            if k < len(tr): fit_text(c, tr[k], D['title_font'], l['size'] - 1, info['cx1'][1] if D['title_align'] == 'right' else l['x0'], H - baseline(l), maxw=info['cx1'][1] - info['cx0'][0], align=D['title_align'])
+            if k < len(tr): fit_text(c, tr[k], D['title_font'], l['size'] - 1, info['cx1'][1] if ta == 'right' else l['x0'], H - baseline(l), maxw=info['cx1'][1] - info['cx0'][0], align=ta)
     # captions
     for cap in info['captions']:
         bold, rest = T.get(cap['id'], [cap['bold'], cap['rest']])
@@ -373,12 +378,12 @@ def draw_page(c, pn, L, T, parts):
     for fd in info['frames']:
         if fd['kind'] != 'body':
             tr = parts[fd['items'][0][0]][0]
-            fn = D['heading_font'] + ('-I' if fd['kind'] in ('h4', 'h5') else '-B')
+            fn = D['heading_font'] + D.get('heading_styles', {}).get(fd['kind'], '-I' if fd['kind'] in ('h4', 'h5') else '-B')
             ls = tr.split('\n') if fd['nl'] > 1 else [tr]
             x = fd['x0'] + (D.get('h2_inset', 0) if fd['kind'] == 'h2' else 0)
             pit = fd['pitch'] or fd['size'] * 1.15
             for k, t in enumerate(ls):
-                fit_text(c, re.sub(r'<[^>]+>', '', t), fn, fd['size'] * .96, x, H - fd['bottom'] + .2 * fd['size'] + pit * (len(ls) - 1 - k), maxw=fd['x1'] - x)
+                fit_text(c, re.sub(r'<[^>]+>|\*\*', '', t), fn, fd['size'] * .96, x, H - fd['bottom'] + .2 * fd['size'] + pit * (len(ls) - 1 - k), maxw=fd['x1'] - x)
             continue
         best = None
         for sc in [x / 100 for x in range(100, 69, -1)]:
@@ -397,7 +402,7 @@ def draw_page(c, pn, L, T, parts):
             words_ = ln[1] if isinstance(ln, tuple) else ' '.join(getattr(w, 'text', '') for w in ln.words).split()
             if extra < .22 * wd or len(f.blPara.lines) < 2: break
             ws = parts[iid][si].split(' '); k = len(words_)
-            if k >= len(ws) or re.search(r'[<>*]', ' '.join(ws[-k:])): break
+            if k >= len(ws) or re.search(r'[<>*]', ' '.join(ws[-k:])) or it['kind'] == 'li': break
             parts[iid][si + 1] = ' '.join(ws[-k:]) + ' ' + parts[iid][si + 1]; parts[iid][si] = ' '.join(ws[:-k])
         scales.append(best); lf = 1.0
         for cand in [x / 100 for x in range(118, 100, -2)]:
@@ -419,19 +424,6 @@ def main(pdf, layout, trf, out):
     for it in L['items']:
         if it['kind'].startswith('h'):
             for s in it['segs']: L['pages'][str(s['page'])]['frames'][s['frame']]['head'] = True
-    # bullet items whose continuation lines were extracted as separate indented ('q') items: join them back
-    host, keep = None, []
-    for it in L['items']:
-        if it['kind'] == 'q' and host is not None and len(it['segs']) == 1 and \
-                (it['segs'][0]['page'], it['segs'][0]['frame']) == (host['segs'][-1]['page'], host['segs'][-1]['frame']):
-            T[host['id']] = T[host['id']].rstrip() + ' ' + T[it['id']].lstrip()
-            host['segs'][-1]['letters'] += it['segs'][0]['letters']
-            fr = L['pages'][str(it['segs'][0]['page'])]['frames'][it['segs'][0]['frame']]
-            fr['items'] = [x for x in fr['items'] if x[0] != it['id']]
-            continue
-        host = it if it['kind'] == 'li' else None
-        keep.append(it)
-    L['items'] = keep
     for k, v in T.items():
         if isinstance(v, str): T[k] = re.sub(r'(Şekil|Tablo|Bölüm|Video|Kutu) (?=\d)', '\\1\u00a0', v)
     parts = {it['id']: split_share(T[it['id']], it['segs']) for it in L['items']}
@@ -442,6 +434,9 @@ def main(pdf, layout, trf, out):
         writer.add_page(reader.pages[pn - 1])
         page = writer.pages[-1]
         info = L['pages'][str(pn)]
+        keepc = {tuple(q) for cell in info['cells'] if T.get(cell['id']) == '=' for q in cell.get('pos', [])}      # "=" keeps the source glyphs
+        info['drop'] = [q for q in info['drop'] if tuple(q) not in keepc]
+        info['cells'] = [cell for cell in info['cells'] if T.get(cell['id']) != '=']
         st[pn] = strip_text(writer, page, info['drop'], info['w'])
         buf = io.BytesIO()
         c = canvas.Canvas(buf, pagesize=(info['w'], info['h']))
@@ -450,7 +445,7 @@ def main(pdf, layout, trf, out):
                 x, y = ln['pos']
                 if any(abs(sy - y) < 0.8 and sx - 1 <= x < se - 0.5 for sy, sx, se in st[pn]['spans']):
                     fit_text(c, ln['text'], sans(fx['font']), fx['size'] * (.95 if 'Cond' in fx['font'] else 1), x, y, color=cmyk(fx['color']))
-        for x0, y0, x1, y1 in T.get('_erase', {}).get(str(pn), []):      # stray vector marks belonging to removed text
+        for x0, y0, x1, y1 in T.get('_erase', {}).get(str(pn), []) + info.get('erase', []):      # stray vector marks belonging to removed text
             c.setFillColor(CMYKColor(0, 0, 0, 0)); c.rect(x0, info['h'] - y1, x1 - x0, y1 - y0, stroke=0, fill=1)
         report[pn] = draw_page(c, pn, L, T, parts)
         c.showPage(); c.save()

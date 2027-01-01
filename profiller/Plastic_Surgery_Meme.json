@@ -3,9 +3,10 @@
  "opener": {"font": ["LightCondensed"], "size": [23.5, 24.5]},
  "page_number": {"font": ["RomanCondensed"], "size": [9.4, 9.6], "top_max": 40},
  "columns": {"x0": [36.9, 309.0], "x1": [294.9, 566.9], "odd_offset": 8.5, "split": 302},
+ "bullet_fonts": ["Wingdings"],
  "body_fonts": ["Palatino"],
  "symbol_fonts": ["STIX"],
- "label_fonts": ["Arial"],
+ "label_fonts": ["Arial", "Calibri"],
  "photo_label_fonts": ["Helv"],
  "link_color_rgb": [[0, 0.1], [0.45, 0.55], [0.6, 1]],
  "roles": [
@@ -24,8 +25,9 @@
   {"role": "syn", "font": ["RomanCondensed"], "size": [7.8, 8.2], "max_len": 1},
   {"role": "bul", "font": ["Wingdings"]},
   {"role": "bul", "text_re": "^[•\uf097\uf0a7]"},
-  {"role": "keep", "text_re": "Elsevier", "size": [10.5, 99]},
-  {"role": "keep", "font": ["BoldCondensed"], "size": [10.8, 11.2]},
+  {"role": "keep", "text_re": "Elsevier|eBooks|^[+]$", "size": [10.9, 99]},
+  {"role": "h5", "font": ["BoldCondensed"], "size": [10.8, 11.2]},
+  {"role": "num", "font": ["BoldCondensed"], "size": [9.2, 10.8], "text_re": "^([0-9]{1,2}|[A-Z])[.]$", "note": "list numbers"},
   {"role": "sup", "font": ["Palatino"], "size": [0, 6.8]},
   {"role": "body", "font": ["Palatino", "STIX"], "size": [9.2, 10.8]}
  ],
@@ -38,7 +40,7 @@
   "serif": "pagella", "link": "#0080ac",
   "sans_map": [["Light", "Lite"], ["Condensed|Narrow|Arial", "Cond"]],
   "condensed_re": "Condensed|Narrow|Arial",
-  "heading_font": "Cond", "caption_font": "Lite", "title_font": "Lite", "title_align": "right", "h2_inset": 2.8,
+  "heading_font": "Cond", "heading_styles": {"h5": "-B"}, "caption_font": "Lite", "title_font": "Lite", "title_align": "auto", "h2_inset": 2.8,
   "runhead_right": 520.5, "runhead_left_end": 565,
   "tab_labels": {"SECTION": "KISIM", "CHAPTER": "BÖLÜM"}, "synopsis": "Ö Z E T"
  }

@@ -9,6 +9,7 @@ GLOSS   : glossary target not found
 import json, re, sys, collections
 def nums(t):
     t = re.sub(r'\[(?:kaynakta|özgün):[^\]]*\]', '', t)
+    t = re.sub(r'\(cid:\d+\)', '', t)
     return collections.Counter(n.replace(',', '.') for n in re.findall(r'\d+(?:[.,]\d+)?', re.sub(r'(?<=\d)[.,](?=\d{3}\b)', '', t)))
 SHOUT = {'NOT', 'DO', 'NEVER', 'ALWAYS', 'MUST', 'AND', 'OR', 'THE'}
 def abbrs(t): return {a.rstrip('s') for a in re.findall(r'\b[A-Z][A-Z&]{1,5}\d*s?\b', t)} - SHOUT
@@ -55,6 +56,7 @@ def main(layout, trf, glossf=None, oku=None):
     for k, s in src.items():
         if k not in T: probs.append(f'{k}: missing'); continue
         t = text_of(T[k])
+        if t == '=': continue
         if not t.strip(): probs.append(f'{k}: empty'); continue
         ps, pt = plain(s), plain(t)
         ns, nt = nums(s), nums(t)
@@ -81,8 +83,11 @@ def main(layout, trf, glossf=None, oku=None):
         en_n, tr_n = len(NEG_EN.findall(re.sub(r'not only', '', ps))), neg_tr(low(pt))
         if en_n and tr_n < max(1, en_n * .6): hits.append(f'olumsuzluk {en_n}->{tr_n}')
         if hits: mean.append(f'{k}: {", ".join(hits)} | {ps[:90]}')
-        crit = lambda x: NEG_EN.search(x) or any(re.search(en, x, re.I) for en, tr, n in RULES)
-        if crit(ps): pairs.append((k, [x for x in sents(ps) if crit(x)], pt))
+        crit = lambda x: NEG_EN.search(x) or any(re.search(en, x, re.I) for en, tr, n in RULES if n not in ('artış', 'preop', 'postop', 'anterior', 'posterior', 'superior', 'inferior'))
+        if crit(ps) and not k.endswith(('_rh', '_h1')):
+            es, ts = sents(ps), sents(pt)
+            if len(es) == len(ts): pairs.append((k, [f'EN {e}\nTR {t2}' for e, t2 in zip(es, ts) if crit(e)], ''))
+            else: pairs.append((k, ['EN ' + x for x in es if crit(x)], pt))
         lt = low(pt)
         for g in G:
             if re.search(r'\b' + re.escape(g['source']) + r'\b', ps, re.I) and not all(re.search(x, lt) for x in stem_re(g['target'].split('/')[0])):
@@ -93,7 +98,7 @@ def main(layout, trf, glossf=None, oku=None):
         for x in lst: print(f'  {tag} {x}')
     if oku:
         with open(oku, 'w') as f:
-            for k, ss, t in pairs: f.write(f'<<{k}>>\n' + '\n'.join('EN ' + x for x in ss) + f'\nTR {t}\n\n')
+            for k, ss, t in pairs: f.write(f'<<{k}>>\n' + '\n'.join(ss) + (f'\nTR {t}' if t else '') + '\n\n')
         print('ikinci okuma dosyası:', oku, len(pairs), 'öğe')
     sys.exit(1 if probs else 0)
 if __name__ == '__main__':
