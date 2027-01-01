@@ -17,7 +17,7 @@ def caps(t):
     L = re.findall(r'[^\W\d_]', t); return L and sum(ch.isupper() for ch in L) / len(L) > .6
 def cites(t): return re.findall(r'\((?:[^()]*\b[A-Z][a-z]+[^()]*,? )(?:1[89]|20)\d\d[a-z]?\)', t)
 def low(t): return t.replace('İ', 'i').replace('I', 'ı').lower()
-plain = lambda t: re.sub(r'<[^>]+>|\*\*', '', t)
+plain = lambda t: re.sub(r'</?[a-z][^>]*>|\*\*', '', t)
 def text_of(v): return v if isinstance(v, str) else ' '.join(v)
 def stem_re(target):
     """match a Turkish term with suffixes and consonant softening (cep > cebi, kontraktür > kontraktürü)"""

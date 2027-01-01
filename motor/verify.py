@@ -15,7 +15,7 @@ for pg in pp.pages:
     for a, b in ((0, W / 2 + 7), (W / 2 + 7, W)):
         o += (pg.crop((a, 0, b, pg.height)).extract_text() or '') + '\n'
 import unicodedata
-norm = lambda s: re.sub(r'[^a-z0-9çğıöşü]', '', unicodedata.normalize('NFKD', re.sub(r'<[^>]+>|\*\*', '', s).replace('İ', 'i').replace('I', 'ı').lower()).replace('\u0307', ''))
+norm = lambda s: re.sub(r'[^a-z0-9çğıöşü]', '', unicodedata.normalize('NFKD', re.sub(r'</?[a-z][^>]*>|\*\*', '', s).replace('İ', 'i').replace('I', 'ı').lower()).replace('\u0307', ''))
 import logging
 logging.disable(logging.ERROR)
 on2 = norm(subprocess.run(['pdftotext', out, '-'], capture_output=True, text=True).stdout.replace('-\n', '').replace('\xad', ''))

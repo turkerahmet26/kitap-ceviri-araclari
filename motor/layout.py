@@ -50,7 +50,7 @@ def hyph_word(w):
 
 def hyphenate(t):
     out, depth = [], 0
-    toks = re.split(r'(<[^>]+>|\(|\)|[^\W\d_]+)', t)
+    toks = re.split(r'(</?[a-z][^>]*>|\(|\)|[^\W\d_]+)', t)
     for j, tok in enumerate(toks):
         if tok == '(': depth += 1
         elif tok == ')': depth = max(0, depth - 1)
@@ -337,7 +337,7 @@ def draw_cells(c, info, T, pn):
             st = ParagraphStyle('c', fontName=font, fontSize=size, leading=size * 1.14, alignment={'left': 0, 'center': 1, 'right': 2}[al], textColor=col)
             p = Paragraph(esc(tr, link=False), st)
             pw, ph = p.wrap(avail_w, 1000)
-            widest = max([pdfmetrics.stringWidth(x, font, size) for x in re.sub(r'<[^>]+>|\*\*', '', tr).split()] or [0])
+            widest = max([pdfmetrics.stringWidth(x, font, size) for x in re.sub(r'</?[a-z][^>]*>|\*\*', '', tr).split()] or [0])
             if (ph <= avail_h + 0.5 and widest <= avail_w) or size < 5.2: break
             size -= 0.15
         if box: p.drawOn(c, x0, H - (box[1] + box[3]) / 2 - ph / 2 + size * .05)
@@ -406,7 +406,7 @@ def draw_page(c, pn, L, T, parts):
             x = fd['x0'] + (D.get('h2_inset', 0) if fd['kind'] == 'h2' else 0)
             pit = fd['pitch'] or fd['size'] * 1.15
             for k, t in enumerate(ls):
-                fit_text(c, re.sub(r'<[^>]+>|\*\*', '', t), fn, fd['size'] * .96, x, H - fd['bottom'] + .2 * fd['size'] + pit * (len(ls) - 1 - k), maxw=fd['x1'] - x)
+                fit_text(c, re.sub(r'</?[a-z][^>]*>|\*\*', '', t), fn, fd['size'] * .96, x, H - fd['bottom'] + .2 * fd['size'] + pit * (len(ls) - 1 - k), maxw=fd['x1'] - x)
             continue
         best = None
         for sc in [x / 100 for x in range(100, 69, -1)]:

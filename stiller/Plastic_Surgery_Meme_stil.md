@@ -25,10 +25,11 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - B4: "mico-cavities", "waisted motion", "facia", "angle of Lewis" (Louis).
 - B5: "intercoastal", "cuff-off tissue", "taught".
 - B6: "moderated", "breast mount" (mound), "patent" (patient).
+- B9: "ore" (are), "superomedial medical technique", "following mastectomy" (reduction mammaplasty), "blood supply to the is".
 - B7: "Adam's formula" (Adams), "without surgery for hemostasis" kuşkulu (surveying?).
 
 ## Bölüm başlıkları
-1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi; 7 Meme büyütme ve mastopeksi sonrası komplikasyonların önlenmesi ve yönetimi; 8 Kısa skar meme küçültme
+1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi; 7 Meme büyütme ve mastopeksi sonrası komplikasyonların önlenmesi ve yönetimi; 8 Kısa skar meme küçültme; 9 Ters T teknikleriyle redüksiyon mammoplastisi
 
 ## Kullanıcı kararları (2027-01-01)
 - Emin olunmayan her söz öbeğinin İngilizcesi metinde parantez içinde verilir; kaynak hatası notları şekil etiketleri dahil metnin içinde kalır (kullanıcı raporları pek okumuyor).
@@ -36,9 +37,10 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - Onaylı terimler: doku ekspanderi; meme tabanı (footprint); bottoming out, double-bubble, sizer İngilizce kalır. Her bölümde ilk geçişte "pürtüklü (tekstüre, textured)", "düz (düz yüzeyli, smooth)", "dalgalanma (rippling)"; İngilizce kalanlarda ilk geçişte Türkçe açıklama parantezde.
 - B4–5 terimleri: waterfall deformity = waterfall (şelale) deformitesi; popcorn capsulorrhaphy = popcorn kapsülorafi; fat graft survival = yağ grefti sağkalımı; mesh expansion = ağ genişletme; Rigottomy = Rigottomi; jackhammering = darbeli hareket; scaffold = iskelet; recipient site = alıcı alan; expansion reversal = genişletme tersinmesi; purse-string = kese ağzı dikişi; limb = kol; pillar = sütun; tailor-tacking, cookie-cutter, hitch stitch, wagon-wheel İngilizce kalır (ilk geçişte açıklama); insizyon adları (owl, smile, sailboat) İngilizce + açıklama; areola = areola; superior/inferior (süperior değil).
 - B8 terimleri: breast reduction = meme küçültme; pucker = büzüntü (pucker); skin brassiere = deri sutyeni; high/low-breasted = yüksek/alçak memeli; debulk = inceltmek; cone = konikleştirmek; dog-ear = köpek kulağı (dog-ear); true superomedial pedicle = gerçek superomedial pedikül; zones of adherence = yapışma zonları.
+- B9 terimleri: reduction mammaplasty = redüksiyon mammoplastisi; central mound = santral tepe (central mound); trifurcation suture = trifurkasyon dikişi; bipedicle = bipedikül; back-cut = geri kesi; et al. = ve ark. (italik).
 - Raster şekillerdeki etiketler: `motor/ocr_etiket.py` ile bulunur, tr.json `_over` ile Türkçeleştirilir.
 
 ## Kullanım günlüğü
 - 2027-01-01: başlangıç oturum %0–25, haftalık %0–25; Bölüm 1–2 (PDF 54–83) çevrildi, alt ajan yok. Sonraki: Bölüm 3 (PDF 84).
 - 2027-01-01: Bölüm 1–2 terim onayına göre güncellendi, Bölüm 3 çevrildi. Sonraki: Bölüm 4 (PDF 109).
-- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Bölüm 7 çevrildi. Bölüm 8 çevrildi. Sonraki: Bölüm 9 (PDF 196).
+- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Bölüm 7 çevrildi. Bölüm 8 çevrildi. Bölüm 9 çevrildi. Sonraki: Bölüm 10 (PDF 222).

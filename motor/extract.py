@@ -13,7 +13,7 @@ logging.disable(logging.ERROR)
 import pdfplumber
 BREAKS = [b for b in os.environ.get('BREAKS', '').split('|') if b]   # line starts that must open a new paragraph
 
-LETTERS = lambda t: len(re.findall(r'[^\W\d_]', re.sub(r'<[^>]+>|\*\*', '', t)))
+LETTERS = lambda t: len(re.findall(r'[^\W\d_]', re.sub(r'</?[a-z][^>]*>|\*\*', '', t)))
 FN = lambda w: w['fontname'].split('+')[-1]
 BOLD = lambda f: 'Bold' in f or 'Black' in f
 ITAL = lambda f: 'Italic' in f
@@ -114,7 +114,7 @@ def first_pos(w):
 def main(pdf_path, first, last, out):
     pdf = pdfplumber.open(pdf_path)
     pages, items = {}, []
-    cur = prev = None
+    cur = prev = None; stash = (None, None); in_e = False
     for pn in range(first, last + 1):
         page = pdf.pages[pn - 1]
         W, H = float(page.width), float(page.height)
@@ -134,7 +134,10 @@ def main(pdf_path, first, last, out):
         pnum = [w for w in words if P.get('page_number') and match(P['page_number'], w)]
         C = P['columns']
         oo = C.get('odd_offset', 0.0)
-        if opener or not pnum:          # no page number: take the side from the body text itself
+        epage = bool(pnum) and '.e' in pnum[-1]['text'] and sum(ROLE(w, opener) == 'body' for w in words) > 40
+        if epage != in_e:               # an inserted web-only page (131.e1) carries its own text: keep the running text of the printed pages apart
+            stash, (cur, prev) = (cur, prev), stash; in_e = epage
+        if opener or not pnum or epage:          # no page number: take the side from the body text itself
             bx = [w['x0'] for w in words if ROLE(w, opener) == 'body']
             if bx: lo = min(bx); off = oo if lo > (C['x0'][1] if lo > C['split'] - 10 else C['x0'][0]) + oo / 2 else 0.0
             else: off = oo
@@ -330,7 +333,7 @@ def main(pdf_path, first, last, out):
                 mk = next((m for m in marks if abs(m['bottom'] - l['bottom']) < 5 and 0 < ws[0]['x0'] - m['x0'] < 24), None)
                 bullet = mk is not None or ws[0]['text'].startswith('•')
                 role = l['role']
-                prevtxt = re.sub(r'<sup>[^<]*</sup>|<[^>]+>|\*\*', '', join_words(prev['words'])).rstrip() if prev else ''
+                prevtxt = re.sub(r'<sup>[^<]*</sup>|</?[a-z][^>]*>|\*\*', '', join_words(prev['words'])).rstrip() if prev else ''
                 prevfull = prev is not None and prev['x1'] >= prev['c1'] - 8
                 start = None
                 if role.startswith('h'):
@@ -400,7 +403,7 @@ def main(pdf_path, first, last, out):
         pages[pn] = info
     for it in items:
         it['src'] = clean(it['src'])
-    empty = {it['id'] for it in items if not re.sub(r'<[^>]+>|\*\*|\s', '', it['src'])}
+    empty = {it['id'] for it in items if not re.sub(r'</?[a-z][^>]*>|\*\*|\s', '', it['src'])}
     items = [it for it in items if it['id'] not in empty]
     for info in pages.values():
         for fr in info['frames']: fr['items'] = [x for x in fr['items'] if x[0] not in empty]
