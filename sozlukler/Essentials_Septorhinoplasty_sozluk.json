@@ -1,0 +1,1514 @@
+{
+ "book": "Essentials of Septorhinoplasty (Behrbohm, Tardy)",
+ "terms": [
+  {
+   "source": "septorhinoplasty",
+   "target": "septorinoplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rhinoplasty",
+   "target": "rinoplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "septoplasty",
+   "target": "septoplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rhinosurgery",
+   "target": "rinocerrahi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rhinosurgeon",
+   "target": "rinocerrah",
+   "category": "person",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "functional–aesthetic",
+   "target": "fonksiyonel-estetik",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal tip",
+   "target": "burun ucu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal dorsum",
+   "target": "burun sırtı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dorsal hump",
+   "target": "dorsal hörgüç",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal valve",
+   "target": "nazal valv",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar cartilage",
+   "target": "alar kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lower lateral cartilage",
+   "target": "alt lateral kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "upper lateral cartilage",
+   "target": "üst lateral kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "columella",
+   "target": "kolumella",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "supratip",
+   "target": "supratip",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "turbinate",
+   "target": "konka",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inferior turbinate",
+   "target": "alt konka",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "middle turbinate",
+   "target": "orta konka",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "paranasal sinuses",
+   "target": "paranazal sinüsler",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ethmoid",
+   "target": "etmoid",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "endonasal",
+   "target": "endonazal",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "open approach",
+   "target": "açık yaklaşım",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "closed approach",
+   "target": "kapalı yaklaşım",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "approach",
+   "target": "yaklaşım",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intercartilaginous incision",
+   "target": "interkartilajinöz insizyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transcartilaginous",
+   "target": "transkartilajinöz",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rim incision",
+   "target": "rim insizyonu",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "delivery approach",
+   "target": "delivery yaklaşımı",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "saddle nose",
+   "target": "semer burun",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deviated nose",
+   "target": "eğri burun",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tension nose",
+   "target": "gergin burun",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "obstructive sleep apnea",
+   "target": "obstrüktif uyku apnesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sleep-disordered breathing",
+   "target": "uykuda solunum bozukluğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "apnea–hypopnea index",
+   "target": "apne-hipopne indeksi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "snoring",
+   "target": "horlama",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rhonchopathy",
+   "target": "ronkopati",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "functional endoscopic sinus surgery",
+   "target": "fonksiyonel endoskopik sinüs cerrahisi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mucosa",
+   "target": "mukoza",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "perichondrium",
+   "target": "perikondriyum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "periosteum",
+   "target": "periost",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "graft",
+   "target": "greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "flap",
+   "target": "flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "spreader graft",
+   "target": "spreader greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "infundibulotomy",
+   "target": "infundibulotomi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "uncinate process",
+   "target": "unsinat çıkıntı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ethmoid bulla",
+   "target": "etmoid bulla",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "agger nasi",
+   "target": "agger nasi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "frontal recess",
+   "target": "frontal reses",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "submucous resection",
+   "target": "submukoz rezeksiyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cleft lip",
+   "target": "yarık dudak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal packing",
+   "target": "nazal tampon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "osteotomy",
+   "target": "osteotomi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal breathing",
+   "target": "burun solunumu",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rhinomanometry",
+   "target": "rinomanometri",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "acoustic rhinometry",
+   "target": "akustik rinometri",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Epworth Sleepiness Scale",
+   "target": "Epworth Uykululuk Ölçeği",
+   "category": "scale",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "evidence-based medicine",
+   "target": "kanıta dayalı tıp",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pyriform aperture",
+   "target": "piriform apertür",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "keystone area",
+   "target": "keystone bölgesi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anterior nasal spine",
+   "target": "ön nazal spina",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "perpendicular plate",
+   "target": "perpendiküler lamina",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "quadrangular cartilage",
+   "target": "kuadrangüler kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "medial crus",
+   "target": "medial krus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "plural: kruslar (not krura)"
+  },
+  {
+   "source": "lateral crus",
+   "target": "lateral krus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "plural: kruslar (not krura)"
+  },
+  {
+   "source": "dome",
+   "target": "dom",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tip projection",
+   "target": "uç projeksiyonu",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "polydioxanone",
+   "target": "polidioksanon",
+   "category": "material",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "maxillary sinus",
+   "target": "maksiller sinüs",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "frontal sinus",
+   "target": "frontal sinüs",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sphenoid sinus",
+   "target": "sfenoid sinüs",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal septum",
+   "target": "nazal septum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anterior septum",
+   "target": "anterior septum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "posterior septum",
+   "target": "posterior septum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "composite graft",
+   "target": "kompozit greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "crushed cartilage",
+   "target": "ezilmiş kıkırdak",
+   "category": "material",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal resistance",
+   "target": "nazal direnç",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal obstruction",
+   "target": "burun tıkanıklığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "structure-conserving",
+   "target": "yapıyı koruyan",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial musculoaponeurotic system",
+   "target": "yüzeyel muskuloaponörotik sistem",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cerebrospinal fluid",
+   "target": "beyin omurilik sıvısı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "continuous positive airway pressure",
+   "target": "sürekli pozitif hava yolu basıncı",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal cycle",
+   "target": "nazal siklus",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hyporhinophonia",
+   "target": "hiporinofoni",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hyperrhinophonia",
+   "target": "hiperrinofoni",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "conchotomy",
+   "target": "konkotomi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "olfactory agnosia",
+   "target": "koku agnozisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "source uses 'anosmia' by error in ch1"
+  },
+  {
+   "source": "cartilage-splitting approach",
+   "target": "kıkırdak ayırma yaklaşımı",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "columellar strut",
+   "target": "kolumellar strut",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "shield graft",
+   "target": "kalkan greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tip graft",
+   "target": "uç grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "batten graft",
+   "target": "batten grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "onlay graft",
+   "target": "onlay greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tongue-in-groove",
+   "target": "tongue-in-groove",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "kept English"
+  },
+  {
+   "source": "dome suture technique",
+   "target": "dom sütür tekniği",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rest hump",
+   "target": "rezidüel hörgüç",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Indian rhinoplasty",
+   "target": "Hint rinoplastisi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Italian rhinoplasty",
+   "target": "İtalyan rinoplastisi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tip support",
+   "target": "uç desteği",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "medial crural footplate",
+   "target": "medial krural ayak plağı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nostril sill",
+   "target": "burun deliği eşiği",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "infratip lobule",
+   "target": "infratip lobül",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "complete strip",
+   "target": "tam şerit",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "interrupted strip",
+   "target": "kesintili şerit",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "volume reduction",
+   "target": "hacim azaltma",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transcolumellar incision",
+   "target": "transkolumellar insizyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "marginal incision",
+   "target": "marjinal insizyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lateral osteotomy",
+   "target": "lateral osteotomi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "micro-osteotome",
+   "target": "mikroosteotom",
+   "category": "instrument",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "quilting mattress suture",
+   "target": "kapitone matris sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mucoperichondrial flap",
+   "target": "mukoperikondriyal flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "middle vault",
+   "target": "orta kubbe",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bony vault",
+   "target": "kemik kubbe",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mortise joint",
+   "target": "zıvana eklemi",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "patient dissatisfaction",
+   "target": "hasta memnuniyetsizliği",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasofrontal angle",
+   "target": "nazofrontal açı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasofacial angle",
+   "target": "nazofasiyal açı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasomental angle",
+   "target": "nazomental açı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasolabial angle",
+   "target": "nazolabial açı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mentocervical angle",
+   "target": "mentoservikal açı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Golden Ratio",
+   "target": "Altın Oran",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Frankfurt plane",
+   "target": "Frankfurt düzlemi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tip-defining point",
+   "target": "uç tanımlayıcı nokta",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "columellar show",
+   "target": "kolumella görünümü",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "double break",
+   "target": "çift kırılma",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "aesthetic unit",
+   "target": "estetik ünite",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "leptorrhine",
+   "target": "leptorin",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "platyrrhine",
+   "target": "platirin",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mesorrhine",
+   "target": "mezorin",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "polly beak",
+   "target": "papağan gagası",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inflow area",
+   "target": "giriş bölgesi",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "outflow area",
+   "target": "çıkış bölgesi",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "functional area",
+   "target": "fonksiyonel bölge",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "diffuser",
+   "target": "difüzör",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nozzle",
+   "target": "nozül",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bend",
+   "target": "dirsek",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "slitlike space",
+   "target": "yarık benzeri aralık",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "internal ostium",
+   "target": "iç ostium",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal cycle",
+   "target": "nazal siklus",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rhinoresistometry",
+   "target": "rinorezistometri",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "long-term rhinoflowmetry",
+   "target": "uzun süreli rinoflowmetri",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inspiratory nasal wing collapse",
+   "target": "inspiratuvar burun kanadı kollapsı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hydraulic diameter",
+   "target": "hidrolik çap",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "friction coefficient",
+   "target": "sürtünme katsayısı",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "erectile body of the septum",
+   "target": "septumun erektil cismi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "triangular cartilage",
+   "target": "triangüler kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "body dysmorphic disorder",
+   "target": "beden dismorfik bozukluğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tip recoil",
+   "target": "uç geri yaylanması",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "informed consent",
+   "target": "aydınlatılmış onam",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "eyebrow-tip line",
+   "target": "kaş-uç çizgisi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "infratip triangle",
+   "target": "infratip üçgen",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bossing",
+   "target": "bossing (düğüm benzeri çıkıntı)",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "controlled hypotension",
+   "target": "kontrollü hipotansiyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intravenous sedation",
+   "target": "intravenöz sedasyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Angle class II malocclusion",
+   "target": "Angle sınıf II maloklüzyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "standard photographic views",
+   "target": "standart fotoğraf pozisyonları",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "extracorporeal septum correction",
+   "target": "ekstrakorporeal septum düzeltmesi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "computational fluid dynamics",
+   "target": "hesaplamalı akışkanlar dinamiği",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "swinging door",
+   "target": "sallanan kapı",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "isthmus nasi",
+   "target": "isthmus nasi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "quadrangular plate",
+   "target": "kuadrangüler plak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "scoring",
+   "target": "çizme (scoring)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "morselization",
+   "target": "morselizasyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Doyle splint",
+   "target": "Doyle ateli",
+   "category": "material",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tension septum",
+   "target": "gergin septum",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "extended spreader graft",
+   "target": "uzatılmış spreader greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "caudal septal extension graft",
+   "target": "kaudal septal uzatma grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "caudal septal replacement graft",
+   "target": "kaudal septal replasman grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lateral crural strut graft",
+   "target": "lateral krural strut grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "shield tip graft",
+   "target": "kalkan uç grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar rim graft",
+   "target": "alar kenar (rim) grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pollybeak",
+   "target": "papağan gagası",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "delivery flap",
+   "target": "delivery flebi (dışarı alma flebi)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "double-dome unit",
+   "target": "çift dom ünitesi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "single-dome suture",
+   "target": "tek dom sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "interdomal suture",
+   "target": "interdomal sütür",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "medial crural overlay",
+   "target": "medial krural overlay",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dome division",
+   "target": "dom bölme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cephalic trim",
+   "target": "sefalik kesim",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "boxy tip",
+   "target": "kutu biçimli uç",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bulbous tip",
+   "target": "bulböz uç",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bifid tip",
+   "target": "bifid uç",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "trapezoid tip",
+   "target": "trapezoid uç",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bossae",
+   "target": "bossa",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar retraction",
+   "target": "alar retraksiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rib cartilage",
+   "target": "kaburga kıkırdağı",
+   "category": "material",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar base reduction",
+   "target": "alar taban küçültme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sliding alar flap",
+   "target": "kaydırmalı alar flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar–facial junction",
+   "target": "alar-fasiyal bileşke",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nostril sill",
+   "target": "burun deliği eşiği",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar cinch suture",
+   "target": "alar büzme (alar cinch) sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Weir procedure",
+   "target": "Weir işlemi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar hooding",
+   "target": "alar kapüşonlanma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "twisted nose",
+   "target": "burkulmuş burun",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "crooked nose",
+   "target": "çarpık burun",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "brow-tip line",
+   "target": "kaş-uç çizgisi",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "intermediate osteotomy",
+   "target": "ara osteotomi",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "camouflage graft",
+   "target": "kamuflaj grefti",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "sidewall spreading suture",
+   "target": "yan duvar genişletici sütür",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "clocking suture",
+   "target": "saat yönü (clocking) sütürü",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "flaring suture",
+   "target": "genişletici (flaring) sütür",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "rocker deformity",
+   "target": "sallanma deformitesi",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "open roof deformity",
+   "target": "açık çatı deformitesi",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "inverted-V deformity",
+   "target": "ters V deformitesi",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "hourglass deformity",
+   "target": "kum saati deformitesi",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "dorsal strut",
+   "target": "dorsal strut",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "shave excision",
+   "target": "tıraşlama eksizyonu",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "septocolumellar suture",
+   "target": "septokolumellar sütür",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "hanging columella",
+   "target": "sarkık kolumella",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "ptotic",
+   "target": "ptotik",
+   "notes": "Bölüm 10"
+  },
+  {
+   "source": "cleft lip and palate",
+   "target": "yarık dudak ve damak",
+   "notes": "Bölüm 13"
+  },
+  {
+   "source": "lateral crural steal",
+   "target": "lateral krural çalma",
+   "notes": "Bölüm 13"
+  },
+  {
+   "source": "triple-flap repair",
+   "target": "üçlü flep onarımı",
+   "notes": "Bölüm 13"
+  },
+  {
+   "source": "Lindemann fraise",
+   "target": "Lindemann frezi",
+   "notes": "Bölüm 13"
+  },
+  {
+   "source": "slanted nose",
+   "target": "eğik burun",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "central element",
+   "target": "santral eleman",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "buttress",
+   "target": "payanda",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "naso-orbito-ethmoid fracture",
+   "target": "naso-orbito-etmoid kırık",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "telecanthus",
+   "target": "telekantus",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "rhinoliquorrhea",
+   "target": "rinolikore",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "greenstick fracture",
+   "target": "yeşil ağaç kırığı",
+   "notes": "Bölüm 14"
+  },
+  {
+   "source": "internal splint",
+   "target": "iç atel",
+   "notes": "Bölüm 15"
+  },
+  {
+   "source": "external dressing",
+   "target": "dış pansuman",
+   "notes": "Bölüm 15"
+  },
+  {
+   "source": "synechia",
+   "target": "sineşi",
+   "notes": "Bölüm 15"
+  },
+  {
+   "source": "supraturbinal window",
+   "target": "supratürbinal pencere",
+   "notes": "Bölüm 15"
+  },
+  {
+   "source": "mucociliary clearance",
+   "target": "mukosiliyer klirens",
+   "notes": "Bölüm 15"
+  }
+ ]
+}
