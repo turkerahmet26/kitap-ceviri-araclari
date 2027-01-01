@@ -39,6 +39,8 @@ def match(rule, w):
     if 'max_len' in rule and len(t) > rule['max_len']: return False
     return True
 
+opt_merge_boxes = os.environ.get('NOBOX') is None
+
 def ROLE(w, opener):
     for rule in P['roles']:
         if match(rule, w): return rule['role']
@@ -233,7 +235,7 @@ def main(pdf_path, first, last, out):
             right = cx1[1] if (full or b['x0'] >= mid - 5) else cx1[0]
             if b['x0'] >= mid - 5: right = cx1[1]
             info['captions'].append({'id': f'p{pn}_cap{i+1}', 'x0': b['x0'], 'x1': b['x1'], 'right': max(right, b['x1']), 'top': b['top'],
-                                     'bottom': b['bottom'], 'size': ws[-1]['size'], 'bold': clean(bold),
+                                     'bottom': b['bottom'], 'size': max(w['size'] for w in ws), 'bold': clean(bold),
                                      'rest': '\n'.join(clean(x) for x in rest.split('\n'))})
             drawn += ws
         # ---- cells (tables, figure labels): fragments merged vertically
@@ -343,7 +345,7 @@ def main(pdf_path, first, last, out):
                     score = text[:3]; text = text[3:].strip(); start = {'kind': 'li', 'indent': False, 'score': score}
                 elif cur and cur['kind'] == 'li' and abs(indent - cur.get('hang', 11)) < 3.5:
                     start = None
-                elif cur and cur['kind'] == 'li' and new_frame and indent > 3:
+                elif cur and cur['kind'] == 'li' and new_frame and (indent > 3 or not prevtxt.endswith(('.', ':', ';', '?', '!'))):
                     start = None
                 elif P['quote_indent'][0] < indent < P['quote_indent'][1]:
                     if cur and cur['kind'] == 'q' and (prevfull or new_frame) and gap < 4: start = None
@@ -373,12 +375,21 @@ def main(pdf_path, first, last, out):
                 cur['segs'][-1]['letters'] += LETTERS(text)
                 prev = l
         info['erase'] = []              # inline icons (e.g. the video symbol after "Video 3.1") that would float over reflowed text
-        for w in bw:
+        for w in bw + [w for w in words if str(w['role']).startswith('h')]:
             if re.match(r'\d+\.\d+[a-zA-Z]?$', w['text']):
                 for o in page.curves + page.rects:
                     if 0 < o['x0'] - w['x1'] < 14 and abs(o['top'] - w['top']) < 9 and o['x1'] - o['x0'] < 13 and o['bottom'] - o['top'] < 13:
                         info['erase'].append([round(o['x0'] - .6, 1), round(o['top'] - .6, 1), round(o['x1'] + .6, 1), round(o['bottom'] + .6, 1)])
         shapes = [(r['x0'], r['top'], r['x1'], r['bottom']) for r in page.rects + page.curves if 12 < r['x1'] - r['x0'] < 330 and 8 < r['bottom'] - r['top'] < 130]
+        if opt_merge_boxes:                 # lines of one flow-chart box that were read as separate cells
+            for b in sorted((b for b in shapes if b[2] - b[0] < 190 and b[3] - b[1] > 20), key=lambda b: (b[2] - b[0]) * (b[3] - b[1])):
+                ins = [c_ for c_ in info['cells'] if b[0] - 1 <= c_['x0'] and b[2] + 1 >= c_['x1'] and b[1] - 2 <= c_['top'] and b[3] + 2 >= c_['bottom'] and abs((b[0] + b[2]) - (c_['x0'] + c_['x1'])) < 9]
+                if 2 <= len(ins) <= 5 and abs((b[1] + b[3]) - (min(c_['top'] for c_ in ins) + max(c_['bottom'] for c_ in ins))) < 9:
+                    ins.sort(key=lambda c_: c_['top']); m_ = ins[0]
+                    for c_ in ins[1:]:
+                        m_['src'] += ' ' + c_['src']; m_['nlines'] += c_['nlines']; m_['pos'] += c_['pos']
+                        m_['x0'] = min(m_['x0'], c_['x0']); m_['x1'] = max(m_['x1'], c_['x1']); m_['bottom'] = max(m_['bottom'], c_['bottom']); info['cells'].remove(c_)
+            for n_, c_ in enumerate(info['cells']): c_['id'] = f'p{pn}_c{n_ + 1}'
         for c_ in info['cells']:            # text centred in a drawn box (flow charts): keep the box
             bx = [b for b in shapes if b[0] - 1 <= c_['x0'] and b[2] + 1 >= c_['x1'] and b[1] - 2 <= c_['top'] and b[3] + 2 >= c_['bottom']
                   and abs((b[0] + b[2]) - (c_['x0'] + c_['x1'])) < 7 and abs((b[1] + b[3]) - (c_['top'] + c_['bottom'])) < 9]

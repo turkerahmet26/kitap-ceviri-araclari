@@ -178,7 +178,7 @@ def balance(parts):
         out.append(p)
     return out
 
-def split_share(text, segs):
+def split_share(text, segs, shift=None):
     if len(segs) == 1: return [text]
     words = text.split(' ')
     letters = [len(re.findall(r'[^\W\d_]', TAGRE.sub('', w))) for w in words]
@@ -193,6 +193,8 @@ def split_share(text, segs):
             acc += letters[i]; i += 1
         parts.append(' '.join(words[start:i])); start = i
     parts.append(' '.join(words[start:]))
+    if shift:                       # hand correction: move n words of part k back into part k-1
+        k, n = shift; w_ = parts[k].split(' '); parts[k - 1] += ' ' + ' '.join(w_[:n]); parts[k] = ' '.join(w_[n:])
     return balance(parts)
 
 def styles(scale, lf=1.0, BODY_SIZE=9.5, PITCH=11.0):
@@ -378,6 +380,15 @@ def draw_page(c, pn, L, T, parts):
             size -= 0.1
         p.drawOn(c, cap['x0'], H - cap['top'] - h + size * 0.2)
     draw_cells(c, info, T, pn)
+    for o in T.get('_over', {}).get(str(pn), []):      # labels inside raster figures: cover the old text and write the translation
+        x0, y0, x1, y1, tr = o[:5]; al = o[5] if len(o) > 5 else 'left'; bg = o[6] if len(o) > 6 else (1, 1, 1)
+        ls = tr.split('\n'); lh = (y1 - y0) / len(ls); sz = min(8.2, max(6.5, lh * .98)) ; fn = D['heading_font']
+        room = (x1 - x0) * (1.12 if al != 'center' else 1.2)
+        while max(pdfmetrics.stringWidth(l, fn, sz) for l in ls) > room and sz > 5.5: sz -= .1
+        c.setFillColorRGB(*bg); c.rect(x0 - .8, H - y1 - 1, x1 - x0 + 1.6, y1 - y0 + 1.8, stroke=0, fill=1); c.setFillColor(black); c.setFont(fn, sz)
+        for n_, l in enumerate(ls):
+            yb = H - y0 - lh * n_ - lh * .5 - sz * .34
+            (c.drawString(x0, yb, l) if al == 'left' else c.drawRightString(x1, yb, l) if al == 'right' else c.drawCentredString((x0 + x1) / 2, yb, l))
     for r in info.get('rot', []):
         tr = T.get(r['id'], r['text']); mid_y = (r['y0'] + r['last']) / 2; fn = sans(r['font']); sz = r['size']
         L_ = abs(r['last'] - r['y0']) * 1.25 + 10
@@ -440,7 +451,7 @@ def main(pdf, layout, trf, out):
             for s in it['segs']: L['pages'][str(s['page'])]['frames'][s['frame']]['head'] = True
     for k, v in T.items():
         if isinstance(v, str): T[k] = re.sub(r'(Şekil|Tablo|Bölüm|Video|Kutu) (?=\d)', '\\1\u00a0', v)
-    parts = {it['id']: split_share(T[it['id']], it['segs']) for it in L['items']}
+    parts = {it['id']: split_share(T[it['id']], it['segs'], T.get('_shift', {}).get(it['id'])) for it in L['items']}
     reader = PdfReader(pdf)
     writer = PdfWriter()
     report, st = {}, {}

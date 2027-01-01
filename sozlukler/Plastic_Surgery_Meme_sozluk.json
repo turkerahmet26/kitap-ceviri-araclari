@@ -644,6 +644,62 @@
    "aliases": [],
    "category": "medical",
    "notes": ""
+  },
+  {
+   "source": "breast reduction",
+   "target": "meme küçültme",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "pucker",
+   "target": "büzüntü",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "dog-ear",
+   "target": "köpek kulağı",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "superomedial pedicle",
+   "target": "superomedial pedikül",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "inferior pedicle",
+   "target": "inferior pedikül",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "inverted-T",
+   "target": "ters T",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "upper breast border",
+   "target": "üst meme sınırı",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "breast meridian",
+   "target": "meme meridyeni",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
   }
  ]
 }
