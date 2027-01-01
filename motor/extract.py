@@ -339,6 +339,8 @@ def main(pdf_path, first, last, out):
                 elif bullet:
                     text = text.lstrip('•').strip()
                     start = {'kind': 'li', 'indent': False}
+                elif re.match(r'[0-9] – \D', text) and abs(indent) < 3 and not (cur and cur['kind'] == 'p' and prevfull):      # score list: "0 – normal ..."
+                    score = text[:3]; text = text[3:].strip(); start = {'kind': 'li', 'indent': False, 'score': score}
                 elif cur and cur['kind'] == 'li' and abs(indent - cur.get('hang', 11)) < 3.5:
                     start = None
                 elif cur and cur['kind'] == 'li' and new_frame and indent > 3:
@@ -354,12 +356,13 @@ def main(pdf_path, first, last, out):
                     start = None if (cur['kind'] == 'p' and (prevfull or not prevtxt.endswith(('.', ':', '?', '!')))) else {'kind': 'p', 'indent': False}
                 elif gap > 4 or not prevfull:
                     start = {'kind': 'p', 'indent': False}
-                if start is None and new_frame and BREAKS and text.startswith(tuple(BREAKS)): start = {'kind': 'p', 'indent': False}
+                if start is None and BREAKS and text.startswith(tuple(BREAKS)): start = {'kind': 'p', 'indent': False}
                 if start:
                     cur = {'id': f'i{len(items)+1:03d}', 'kind': start['kind'], 'indent': start['indent'], 'src': '', 'segs': []}
                     cur['gap'] = round(gap, 1)
                     if cur['kind'] == 'li':
                         cur['hang'] = round(indent, 1); cur['marker'] = mk['text'] if mk and re.match(r'[0-9A-Za-z]', mk['text']) else '•'
+                        if start.get('score'): cur['marker'] = start['score']; cur['hang'] = 15.0
                         cur['mx'] = round((mk['x0'] - c0) if mk else 0, 1)
                     items.append(cur)
                 cur['src'] = text if not cur['src'] else join_lines(cur['src'], text)

@@ -24,9 +24,10 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - B3: "triatic" (ptotic), "exciting" (existing), "a traumatic" (atraumatic), "braded", "tejp". Kontrol: Şekil 3.10 "205 (105 cm)" (10,5 olmalı?), "tragion", "absorbable nylon".
 - B4: "mico-cavities", "waisted motion", "facia", "angle of Lewis" (Louis).
 - B5: "intercoastal", "cuff-off tissue", "taught".
+- B6: "moderated", "breast mount" (mound), "patent" (patient).
 
 ## Bölüm başlıkları
-1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi
+1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi
 
 ## Kullanıcı kararları (2027-01-01)
 - Emin olunmayan her söz öbeğinin İngilizcesi metinde parantez içinde verilir; kaynak hatası notları şekil etiketleri dahil metnin içinde kalır (kullanıcı raporları pek okumuyor).
@@ -37,4 +38,4 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 ## Kullanım günlüğü
 - 2027-01-01: başlangıç oturum %0–25, haftalık %0–25; Bölüm 1–2 (PDF 54–83) çevrildi, alt ajan yok. Sonraki: Bölüm 3 (PDF 84).
 - 2027-01-01: Bölüm 1–2 terim onayına göre güncellendi, Bölüm 3 çevrildi. Sonraki: Bölüm 4 (PDF 109).
-- 2027-01-01: Bölüm 4–5 çevrildi. Sonraki: Bölüm 6 (PDF 144).
+- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Sonraki: Bölüm 7 (PDF 154).

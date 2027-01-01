@@ -326,7 +326,7 @@ def draw_cells(c, info, T, pn):
                 below = min(below, o['top'])
         avail_h = (cell['bottom'] - cell['top']) + max(0, min(below - cell['bottom'] - 2, cell['size'] * 2.4))
         if cell['id'] in T.get('_w', {}) and wl[1]: avail_h = wl[1]
-        font = sans(cell['font'])
+        font = 'Serif' if re.search('Minion|Palatino|Times', cell['font']) else sans(cell['font'])
         size = cell['size']
         col = cmyk(cell['color'])
         box = cell.get('box')
