@@ -385,6 +385,17 @@ def draw_page(c, pn, L, T, parts):
         p.drawOn(c, cap['x0'], H - cap['top'] - h + size * 0.2)
     draw_cells(c, info, T, pn)
     for o in T.get('_over', {}).get(str(pn), []):      # labels inside raster figures: cover the old text and write the translation
+        if isinstance(o, dict) and 'ref' in o:      # italic author note under a reference: {"ref": [x0, x_first, top, x1, bottom], "t": text, "size": pt}
+            from reportlab.platypus import Paragraph as P_
+            from reportlab.lib.styles import ParagraphStyle as S_
+            x0, xf, y0, x1, y1 = o['ref']; lh = 9.0; sz = o.get('size', 8); c.setFillColorRGB(1, 1, 1)
+            c.rect(xf - .6, H - y0 - 8.6, x1 - xf + 4, 9.4, stroke=0, fill=1); c.rect(x0 - .6, H - y1 - .6, x1 - x0 + 4, y1 - y0 - 8.0, stroke=0, fill=1)
+            while True:
+                q = P_('<i>' + o['t'] + '</i>', S_('r', fontName=o.get('font', 'Serif'), fontSize=sz, leading=min(9.0, sz * 1.13), firstLineIndent=xf - x0))
+                h_ = q.wrap(x1 - x0, 999)[1]
+                if h_ <= y1 - y0 + 2.5 or sz < 6: break
+                sz -= .1
+            q.drawOn(c, x0, H - y0 - h_ + .6); continue
         if isinstance(o, dict):         # {"box": [x0, top, x1, bottom], "t": text, "bg": rgb, "color": rgb, "size": pt, "bold": 1, "rot": 90}
             if o.get('paras'):          # a whole text page inside an image: [[indent, space before, align 0|1, markup], ...] with fixed size
                 from reportlab.platypus import Paragraph as P_
@@ -461,13 +472,13 @@ def draw_page(c, pn, L, T, parts):
 
 def main(pdf, layout, trf, out):
     L = json.load(open(layout)); T = json.load(open(trf))
-    for p in L['pages'].values():
+    for _pn, p in L['pages'].items():
         for cp in p['captions']:
             lim = min([b['top'] for b in p['frames'] + p['cells'] + p['captions'] if b['top'] > cp['bottom'] - 2 and b['x0'] < cp['right'] and b['x1'] > cp['x0']] + [p['h'] - 32])
             cp['ext'] = max(3, min(22, lim - cp['bottom'] - 5))
         for f in p['frames']:
             if f['kind'] != 'body': continue
-            below = [g['top'] for g in p['frames'] if g['col'] == f['col'] and g['top'] > f['bottom']] + [g['top'] - 6 for g in p['cells'] + p['captions'] if g['top'] > f['bottom'] and g['x0'] < f['x1'] and g['x1'] > f['x0']]
+            below = [g['top'] for g in p['frames'] if g['col'] == f['col'] and g['top'] > f['bottom']] + [g['top'] - 6 for g in p['cells'] + p['captions'] if g['top'] > f['bottom'] and g['x0'] < f['x1'] and g['x1'] > f['x0']] + [o['box'][1] for o in T.get('_over', {}).get(_pn, []) if isinstance(o, dict) and o.get('head') and o['box'][1] > f['bottom'] and o['box'][0] < f['x1'] and o['box'][2] > f['x0']]
             if below and min(below) - f['bottom'] < 45: f['ext'] = max(3, min(below) - f['bottom'] - 10)
             elif not below and f['bottom'] > P['page_bottom'] - 52: f['ext'] = max(3, P['page_bottom'] - f['bottom'])
     for it in L['items']:
