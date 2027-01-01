@@ -389,7 +389,6 @@ def draw_page(c, pn, L, T, parts):
             from reportlab.platypus import Paragraph as P_
             from reportlab.lib.styles import ParagraphStyle as S_
             x0, xf, y0, x1, y1 = o['ref']; lh = 9.0; sz = o.get('size', 8); c.setFillColorRGB(1, 1, 1)
-            c.rect(xf - .6, H - y0 - 8.6, x1 - xf + 4, 9.4, stroke=0, fill=1); c.rect(x0 - .6, H - y1 - .6, x1 - x0 + 4, y1 - y0 - 8.0, stroke=0, fill=1)
             while True:
                 q = P_('<i>' + o['t'] + '</i>', S_('r', fontName=o.get('font', 'Serif'), fontSize=sz, leading=min(9.0, sz * 1.13), firstLineIndent=xf - x0))
                 h_ = q.wrap(x1 - x0, 999)[1]
@@ -497,6 +496,16 @@ def main(pdf, layout, trf, out):
         keepc = {tuple(q) for cell in info['cells'] if T.get(cell['id']) == '=' for q in cell.get('pos', [])}      # "=" keeps the source glyphs
         info['drop'] = [q for q in info['drop'] if tuple(q) not in keepc]
         info['cells'] = [cell for cell in info['cells'] if T.get(cell['id']) != '=']
+        refs = [o['ref'] for o in T.get('_over', {}).get(str(pn), []) if isinstance(o, dict) and 'ref' in o]      # author notes: remove the source text itself
+        if refs:
+            import pdfplumber
+            with pdfplumber.open(pdf) as pb:
+                chs = pb.pages[pn - 1].chars; off_ = sorted(round(q['top'] + q['matrix'][5], 2) for q in chs); off_ = off_[len(off_) // 2]
+                for ch in chs:
+                    top_ = off_ - ch['matrix'][5]      # line top from the baseline, so symbol fonts count too
+                    for x0, xf, y0, x1, y1 in refs:
+                        if x0 - 1 <= ch['x0'] <= x1 + 4 and ((abs(top_ - y0) < 3 and ch['x0'] >= xf - .5) or y0 + 3 < top_ < y1 - 5):
+                            info['drop'].append((round(ch['matrix'][4], 1), round(ch['matrix'][5], 1)))
         st[pn] = strip_text(writer, page, info['drop'], info['w'])
         buf = io.BytesIO()
         c = canvas.Canvas(buf, pagesize=(info['w'], info['h']))
