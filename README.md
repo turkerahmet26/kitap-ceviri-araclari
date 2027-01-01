@@ -28,3 +28,16 @@ The skill reads both at the start of a session and updates them at the end.
 Requirements: `pdfplumber`, `pypdf`, `reportlab`, fonts Liberation Serif + Carlito.
 
 Book PDFs and translated text do not belong in this repository (it is public); only scripts, glossaries and style sheets.
+
+## motor/ — tek, ayarla çalışan sürüm (yeni kitaplar için bunu kullanın)
+Kitaba özgü her şey `profiller/<Kitap>.json` içindedir; betikler değiştirilmez.
+
+```bash
+bash motor/kur.sh                                                   # yazı tipleri, paketler (oturumda bir kez)
+python3 motor/profil.py kitap.pdf "54-66" profiller/Kitap.json      # yeni kitap: taslak ayar + yazı tipi tablosu
+python3 motor/extract.py profiller/Kitap.json kitap.pdf 54 66 b1    # b1/layout.json, b1/source.md
+python3 motor/checks.py b1/layout.json b1/tr.json sozlukler/Kitap_sozluk.json --oku b1/oku.txt
+python3 motor/layout.py profiller/Kitap.json kitap.pdf b1/layout.json b1/tr.json b1/out.pdf
+python3 motor/verify.py kitap.pdf b1/layout.json b1/tr.json b1/out.pdf
+```
+Sınandığı kitap: Plastic Surgery 5. baskı Cilt 5 (Bölüm 1–2). Kökteki `extract*.py / layout*.py`, `greens/` ve `ferraro/` eski kitapların kendi sürümleridir; o kitaplara devam ederken onlar kullanılır.

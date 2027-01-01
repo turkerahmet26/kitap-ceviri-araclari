@@ -1,0 +1,509 @@
+{
+ "book": "Plastic Surgery, 5th ed., Vol. 5: Breast (Nahabedian/Neligan, Elsevier 2023)",
+ "terms": [
+  {
+   "source": "breast augmentation",
+   "target": "meme büyütme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mastopexy",
+   "target": "mastopeksi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "augmentation mastopexy",
+   "target": "büyütme mastopeksisi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "capsular contracture",
+   "target": "kapsül kontraktürü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "implant malposition",
+   "target": "implant malpozisyonu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rippling",
+   "target": "dalgalanma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "wrinkling",
+   "target": "kırışma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ptosis",
+   "target": "pitoz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pseudoptosis",
+   "target": "psödopitoz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "body dysmorphic disorder",
+   "target": "beden dismorfik bozukluğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "footprint",
+   "target": "taban izi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "upper pole",
+   "target": "üst pol",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lower pole",
+   "target": "alt pol",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inframammary fold",
+   "target": "inframamaryan sulkus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nipple areola complex",
+   "target": "meme başı-areola kompleksi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "circummammary ligament",
+   "target": "sirkummamaryan ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "zone of adhesion",
+   "target": "yapışma zonu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "Cooper's ligaments",
+   "target": "Cooper ligamentleri",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial fascial system",
+   "target": "yüzeyel fasyal sistem",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "corpus mammae",
+   "target": "corpus mammae",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lamina / lamella",
+   "target": "lamina / lamella",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "smooth implant",
+   "target": "düz implant",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "textured implant",
+   "target": "pürtüklü implant",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "microtextured / macrotextured",
+   "target": "mikropürtüklü / makropürtüklü",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "texturization",
+   "target": "pürtüklendirme",
+   "category": "implant",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "tear-shaped / teardrop implant",
+   "target": "damla şekilli implant",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "round implant",
+   "target": "yuvarlak implant",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anatomical implant",
+   "target": "anatomik implant",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "form-stable",
+   "target": "form stabil",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "form stability",
+   "target": "form stabilitesi",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cohesivity",
+   "target": "kohezivite",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "highly cohesive",
+   "target": "yüksek kohezif",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fill ratio",
+   "target": "doluluk oranı",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "gel bleed",
+   "target": "jel sızıntısı",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "shell",
+   "target": "kılıf",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sizer",
+   "target": "ölçü protezi",
+   "category": "implant",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "tissue expander",
+   "target": "doku genişletici",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "controlled tissue expansion",
+   "target": "kontrollü doku genişlemesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pocket",
+   "target": "cep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pocket control",
+   "target": "cep kontrolü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "prepectoral / subpectoral",
+   "target": "prepektoral / subpektoral",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "subglandular / subfascial",
+   "target": "subglandüler / subfasyal",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dual plane",
+   "target": "dual plan",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "pinch test",
+   "target": "çimdik testi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "biodimensional planning",
+   "target": "biyoboyutsal planlama",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "composite augmentation",
+   "target": "kompozit büyütme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "double-bubble deformity",
+   "target": "çift balon deformitesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "animation deformity",
+   "target": "animasyon deformitesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "waterfall deformity / effect",
+   "target": "şelale deformitesi / etkisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bottoming out",
+   "target": "aşağı çökme",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "symmastia",
+   "target": "simasti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "amastia",
+   "target": "amasti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "constricted breast",
+   "target": "konstrikte meme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tuberous breast",
+   "target": "tüberöz meme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "breast implant illness",
+   "target": "meme implantı hastalığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "breast implant-associated anaplastic large cell lymphoma",
+   "target": "meme implantı ilişkili anaplastik büyük hücreli lenfoma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "black-box warning",
+   "target": "kara kutu uyarısı",
+   "category": "general",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "fat transfer",
+   "target": "yağ transferi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "revision surgery",
+   "target": "revizyon cerrahisi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "secondary surgery",
+   "target": "sekonder cerrahi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "reoperation",
+   "target": "yeniden ameliyat",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin envelope",
+   "target": "deri zarfı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "soft tissue envelope",
+   "target": "yumuşak doku zarfı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "soft tissue coverage",
+   "target": "yumuşak doku örtüsü",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "undermining",
+   "target": "alttan serbestleştirme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin-sparing / nipple-sparing mastectomy",
+   "target": "deri koruyucu / meme başı koruyucu mastektomi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "projection point",
+   "target": "projeksiyon noktası",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "monobloc",
+   "target": "monoblok",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dual gel",
+   "target": "çift jel",
+   "category": "implant",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "moratorium",
+   "target": "moratoryum",
+   "category": "general",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Clinical caveats",
+   "target": "Klinik uyarılar",
+   "category": "heading",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Synopsis",
+   "target": "Özet",
+   "category": "heading",
+   "aliases": [],
+   "notes": ""
+  }
+ ]
+}

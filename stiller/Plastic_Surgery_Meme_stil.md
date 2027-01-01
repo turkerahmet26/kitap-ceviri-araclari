@@ -1,0 +1,33 @@
+# Stil dosyası — Plastic Surgery 5. baskı, Cilt 5: Breast (TR)
+
+## Genel
+- Orta mod, orijinal düzen, tıbbi çeviri modu. 754 PDF sayfası. Betikler: motor/ (extract, layout, checks, verify) + profiller/Plastic_Surgery_Meme.json.
+- Bölüm → PDF sayfası (açılış–son kaynak sayfası): 1: 54–66, 2: 67–83, 3: 84–108, 4: 109–. Basılı/PDF farkı sabit değildir (e-kaynakça sayfaları araya girer).
+- Bölüm 1 çıkarımı BREAKS="There are three determinants" ortam değişkeniyle yapıldı. tr.json içindeki _erase anahtarı kalan vektör işaretlerini siler.
+- Bölüm 1 gövde 9,5 pt, Bölüm 2 gövde 10,5 pt (betik otomatik algılar).
+- SECTION → KISIM, CHAPTER → BÖLÜM, SYNOPSIS → ÖZET, Clinical caveats → Klinik uyarılar, References → Kaynaklar, Summary → Özet, Conclusion → Sonuç, "Access the reference list online at" → "Kaynak listesine çevrimiçi erişim:".
+- Kitapta kısaltma listesi/dizin yok; kısaltmalar metinden toplandı.
+
+## Kısaltmalar (kaynaktaki gibi; her bölümde ilk geçişte açılım + parantez)
+ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli lenfoma; BIA-ALCL meme implantı ilişkili ALCL; BII meme implantı hastalığı; BMI vücut kitle indeksi; BCRL meme kanseri ilişkili lenfödem; CC kapsül kontraktürü; CTA bilgisayarlı tomografi anjiyografi; DIEP derin inferior epigastrik perforatör; DTI doğrudan implant; EBW mevcut taban genişliği; EVE eksternal vakum genişletme; FDA Gıda ve İlaç Dairesi; HRUS yüksek çözünürlüklü ultrason; ICG indosiyanin yeşili; IMA/IMV internal mammaryan arter/ven; IMF inframamaryan sulkus; ISO Uluslararası Standardizasyon Örgütü; LD latissimus dorsi; MRI manyetik rezonans görüntüleme; NAC meme başı-areola kompleksi; NSM meme başı koruyucu mastektomi; PAP profunda arter perforatörü; PMRT mastektomi sonrası radyoterapi; RT radyoterapi; SFS yüzeyel fasya sistemi; SGAP/IGAP superior/inferior gluteal arter perforatörü; SIEA yüzeyel inferior epigastrik arter; SSM deri koruyucu mastektomi; TBW gerçek taban genişliği; TRAM transvers rektus abdominis miyokutanöz; TUG/TMG transvers üst grasilis/transvers miyokutanöz grasilis; VLNT vaskülarize lenf nodu transferi. N:IMF, SN:N, N:ST, CL:BR, US, USA, UK, cc, X/Y/Z aynen.
+
+## Biçim
+- Ondalık virgül, binlik nokta; % önde (%30); birimler aynen. et al. → ve ark.; atıflar aynen.
+- "Fig." → **Şekil**, "Table" → **Tablo**. Kredi satırında kaynak künyesi aynen, cümle çevrilir.
+- Ürün/şirket adları aynen (B-Lite, Ergonomix, Biocell, Siltex, IDEAL Implant).
+- Kaynak hatası: düzeltme + [kaynakta: …].
+
+## Saptanan kaynak hataları / kontrol edilecekler
+- B1: Şekil 1.15 "Copper's" → Cooper. "⊆ 2:1" simgesi kuşkulu, aynen bırakıldı.
+- B2: "device’rather", "silicon" (silicone), "mandril" (mandrel), Şekil 2.4 "or" (of). "ammonium carbide" kuşkulu (carbonate?), aynen çevrildi.
+
+## Bölüm başlıkları
+1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu
+
+## Kullanıcı kararları (2027-01-01)
+- Emin olunmayan her söz öbeğinin İngilizcesi metinde parantez içinde verilir; kaynak hatası notları şekil etiketleri dahil metnin içinde kalır (kullanıcı raporları pek okumuyor).
+- US/USA/UK dahil kısaltmalar İngilizce kalır.
+- Deneme: kitabın temel terimleri çeviriden önce kullanıcıya onaylatılıyor.
+
+## Kullanım günlüğü
+- 2027-01-01: başlangıç oturum %0–25, haftalık %0–25; Bölüm 1–2 (PDF 54–83) çevrildi, alt ajan yok. Sonraki: Bölüm 3 (PDF 84).
