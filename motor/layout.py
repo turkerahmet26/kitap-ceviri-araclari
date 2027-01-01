@@ -194,7 +194,11 @@ def split_share(text, segs, shift=None):
         parts.append(' '.join(words[start:i])); start = i
     parts.append(' '.join(words[start:]))
     if shift:                       # hand correction: move n words of part k back into part k-1
-        k, n = shift; w_ = parts[k].split(' '); parts[k - 1] += ' ' + ' '.join(w_[:n]); parts[k] = ' '.join(w_[n:])
+        k, n = shift                # n < 0: move the last -n words of part k-1 forward into part k
+        if n < 0:
+            w_ = parts[k - 1].split(' '); parts[k] = ' '.join(w_[n:]) + ' ' + parts[k]; parts[k - 1] = ' '.join(w_[:n])
+        else:
+            w_ = parts[k].split(' '); parts[k - 1] += ' ' + ' '.join(w_[:n]); parts[k] = ' '.join(w_[n:])
     return balance(parts)
 
 def styles(scale, lf=1.0, BODY_SIZE=9.5, PITCH=11.0):
@@ -490,8 +494,8 @@ def main(pdf, layout, trf, out):
                 x, y = ln['pos']
                 if any(abs(sy - y) < 0.8 and sx - 1 <= x < se - 0.5 for sy, sx, se in st[pn]['spans']):
                     fit_text(c, ln['text'], sans(fx['font']), fx['size'] * (.95 if 'Cond' in fx['font'] else 1), x, y, color=cmyk(fx['color']))
-        for x0, y0, x1, y1 in T.get('_erase', {}).get(str(pn), []) + info.get('erase', []):      # stray vector marks belonging to removed text
-            c.setFillColor(CMYKColor(0, 0, 0, 0)); c.rect(x0, info['h'] - y1, x1 - x0, y1 - y0, stroke=0, fill=1)
+        for x0, y0, x1, y1, *col in T.get('_erase', {}).get(str(pn), []) + info.get('erase', []):      # stray vector marks belonging to removed text; optional 5th value = [r, g, b]
+            c.setFillColorRGB(*col[0]) if col else c.setFillColor(CMYKColor(0, 0, 0, 0)); c.rect(x0, info['h'] - y1, x1 - x0, y1 - y0, stroke=0, fill=1)
         report[pn] = draw_page(c, pn, L, T, parts)
         c.showPage(); c.save()
         page.merge_page(PdfReader(buf).pages[0])
