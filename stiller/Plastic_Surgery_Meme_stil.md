@@ -29,7 +29,7 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - B7: "Adam's formula" (Adams), "without surgery for hemostasis" kuşkulu (surveying?).
 
 ## Bölüm başlıkları
-1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi; 7 Meme büyütme ve mastopeksi sonrası komplikasyonların önlenmesi ve yönetimi; 8 Kısa skar meme küçültme; 9 Ters T teknikleriyle redüksiyon mammoplastisi
+1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi; 7 Meme büyütme ve mastopeksi sonrası komplikasyonların önlenmesi ve yönetimi; 8 Kısa skar meme küçültme; 9 Ters T teknikleriyle redüksiyon mammoplastisi; 10 Meme implantı hastalığı: tanı ve yönetim
 
 ## Kullanıcı kararları (2027-01-01)
 - Emin olunmayan her söz öbeğinin İngilizcesi metinde parantez içinde verilir; kaynak hatası notları şekil etiketleri dahil metnin içinde kalır (kullanıcı raporları pek okumuyor).
@@ -43,4 +43,4 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 ## Kullanım günlüğü
 - 2027-01-01: başlangıç oturum %0–25, haftalık %0–25; Bölüm 1–2 (PDF 54–83) çevrildi, alt ajan yok. Sonraki: Bölüm 3 (PDF 84).
 - 2027-01-01: Bölüm 1–2 terim onayına göre güncellendi, Bölüm 3 çevrildi. Sonraki: Bölüm 4 (PDF 109).
-- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Bölüm 7 çevrildi. Bölüm 8 çevrildi. Bölüm 9 çevrildi. Sonraki: Bölüm 10 (PDF 222).
+- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Bölüm 7 çevrildi. Bölüm 8 çevrildi. Bölüm 9 çevrildi. Bölüm 10 çevrildi. Sonraki: Bölüm 11 (PDF 229).

@@ -383,7 +383,8 @@ def draw_page(c, pn, L, T, parts):
     for o in T.get('_over', {}).get(str(pn), []):      # labels inside raster figures: cover the old text and write the translation
         x0, y0, x1, y1, tr = o[:5]; al = o[5] if len(o) > 5 else 'left'; bg = o[6] if len(o) > 6 else (1, 1, 1)
         ls = tr.split('\n'); lh = (y1 - y0) / len(ls); sz = min(8.2, max(6.5, lh * .98)) ; fn = D['heading_font']
-        room = (x1 - x0) * (1.12 if al != 'center' else 1.2)
+        if len(o) > 7: sz = o[7]; fn += '-B'          # larger bold label
+        room = (400 if len(o) > 7 else x1 - x0) * (1.12 if al != 'center' else 1.2)
         while max(pdfmetrics.stringWidth(l, fn, sz) for l in ls) > room and sz > 5.5: sz -= .1
         c.setFillColorRGB(*bg); c.rect(x0 - .8, H - y1 - 1, x1 - x0 + 1.6, y1 - y0 + 1.8, stroke=0, fill=1); c.setFillColor(black); c.setFont(fn, sz)
         for n_, l in enumerate(ls):
