@@ -382,6 +382,17 @@ def draw_page(c, pn, L, T, parts):
     draw_cells(c, info, T, pn)
     for o in T.get('_over', {}).get(str(pn), []):      # labels inside raster figures: cover the old text and write the translation
         if isinstance(o, dict):         # {"box": [x0, top, x1, bottom], "t": text, "bg": rgb, "color": rgb, "size": pt, "bold": 1, "rot": 90}
+            if o.get('paras'):          # a whole text page inside an image: [[indent, space before, align 0|1, markup], ...] with fixed size
+                from reportlab.platypus import Paragraph as P_
+                from reportlab.lib.styles import ParagraphStyle as S_
+                x0, y0, x1, y1 = o['box']; fn = D['heading_font']; sz = o.get('size', 8)
+                c.setFillColorRGB(*o.get('bg', (1, 1, 1))); c.rect(x0, H - y1, x1 - x0, y1 - y0, stroke=0, fill=1); y = H - y0
+                for ind, sb, al, mk in o['paras']:
+                    mk = mk.replace('<b>', f'<font name="{fn}-B">').replace('</b>', '</font>')
+                    q = P_(mk, S_('o', fontName=fn, fontSize=sz, leading=sz * 1.22, leftIndent=ind, firstLineIndent=-12 if ind else 0, alignment=al))
+                    w_, h_ = q.wrap(x1 - x0, 999); y -= sb + h_; q.drawOn(c, x0, y)
+                if y < H - y1: print('OVERFLOW paras', pn, round(H - y1 - y, 1))
+                continue
             x0, y0, x1, y1 = o['box']; ls = o['t'].split('\n'); sz = o.get('size', 7.5); fn = D['heading_font'] + ('-B' if o.get('bold') else '')
             c.setFillColorRGB(*o.get('bg', (1, 1, 1))); c.rect(x0, H - y1, x1 - x0, y1 - y0, stroke=0, fill=1); c.setFillColorRGB(*o.get('color', (0, 0, 0)))
             long_ = (y1 - y0) if o.get('rot') else (x1 - x0)
