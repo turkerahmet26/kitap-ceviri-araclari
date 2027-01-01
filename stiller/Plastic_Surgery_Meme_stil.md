@@ -29,7 +29,7 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - B7: "Adam's formula" (Adams), "without surgery for hemostasis" kuşkulu (surveying?).
 
 ## Bölüm başlıkları
-1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi; 7 Meme büyütme ve mastopeksi sonrası komplikasyonların önlenmesi ve yönetimi; 8 Kısa skar meme küçültme; 9 Ters T teknikleriyle redüksiyon mammoplastisi; 10 Meme implantı hastalığı: tanı ve yönetim; 11 Meme implantı ilişkili anaplastik büyük hücreli lenfoma (BIA-ALCL): tanı ve yönetim
+1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi; 6 Masif kilo kaybı sonrası mastopeksi; 7 Meme büyütme ve mastopeksi sonrası komplikasyonların önlenmesi ve yönetimi; 8 Kısa skar meme küçültme; 9 Ters T teknikleriyle redüksiyon mammoplastisi; 10 Meme implantı hastalığı: tanı ve yönetim; 11 Meme implantı ilişkili anaplastik büyük hücreli lenfoma (BIA-ALCL): tanı ve yönetim; 12 Meme cerrahisinde irrigasyon solüsyonlarının eleştirel analizi
 
 ## Kullanıcı kararları (2027-01-01)
 - Emin olunmayan her söz öbeğinin İngilizcesi metinde parantez içinde verilir; kaynak hatası notları şekil etiketleri dahil metnin içinde kalır (kullanıcı raporları pek okumuyor).
@@ -39,9 +39,11 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - B8 terimleri: breast reduction = meme küçültme; pucker = büzüntü (pucker); skin brassiere = deri sutyeni; high/low-breasted = yüksek/alçak memeli; debulk = inceltmek; cone = konikleştirmek; dog-ear = köpek kulağı (dog-ear); true superomedial pedicle = gerçek superomedial pedikül; zones of adherence = yapışma zonları.
 - B9 terimleri: reduction mammaplasty = redüksiyon mammoplastisi; central mound = santral tepe (central mound); trifurcation suture = trifurkasyon dikişi; bipedicle = bipedikül; back-cut = geri kesi; et al. = ve ark. (italik).
 - B10–11 terimleri: explantation = eksplantasyon; macrotextured = makropürtüklü; en bloc = en blok; smooth/textured = düz/pürtüklü; effusion = efüzyon; registry = kayıt sistemi; event-free survival = olaysız sağkalım; brain fog = beyin sisi.
+- B12 terimleri: triple-antibiotic solution (TAS) = üçlü antibiyotik solüsyonu; povidone-iodine = povidon-iyot; clean-contaminated = temiz-kontamine; in vitro/in vivo çevrilmez; funnel = huni.
+- B12: kaynakta Ralsotnia, BIA-ACL.
 - Raster şekillerdeki etiketler: `motor/ocr_etiket.py` ile bulunur, tr.json `_over` ile Türkçeleştirilir.
 
 ## Kullanım günlüğü
 - 2027-01-01: başlangıç oturum %0–25, haftalık %0–25; Bölüm 1–2 (PDF 54–83) çevrildi, alt ajan yok. Sonraki: Bölüm 3 (PDF 84).
 - 2027-01-01: Bölüm 1–2 terim onayına göre güncellendi, Bölüm 3 çevrildi. Sonraki: Bölüm 4 (PDF 109).
-- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Bölüm 7 çevrildi. Bölüm 8 çevrildi. Bölüm 9 çevrildi. Bölüm 10 çevrildi. Bölüm 11 çevrildi. Sonraki: Bölüm 12 (PDF 246).
+- 2027-01-01: Bölüm 4–5 çevrildi. Bölüm 6 çevrildi. Bölüm 7 çevrildi. Bölüm 8 çevrildi. Bölüm 9 çevrildi. Bölüm 10 çevrildi. Bölüm 11 çevrildi. Bölüm 12 çevrildi. Sonraki: Bölüm 13 (PDF 257).
