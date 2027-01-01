@@ -47,6 +47,7 @@ def main(layout, trf, glossf=None, oku=None):
     for pn, p in L['pages'].items():
         for c in p['captions']: src[c['id']] = c['bold'] + ' ' + c['rest']
         for c in p['cells']: src[c['id']] = c['src']
+        for c in p.get('rot', []): src[c['id']] = c['text']
         for r in p['runhead']: src[f'p{pn}_rh'] = r['text']
         if p['h1']: src[f'p{pn}_h1'] = ' '.join(x['text'] for x in p['h1'])
         for i, t in enumerate(p['toc']): src[f'p{pn}_toc{i+1}'] = t['text']

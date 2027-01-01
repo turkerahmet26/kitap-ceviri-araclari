@@ -16,6 +16,7 @@
   {"role": "keep", "top_max": 40},
   {"role": "keep", "font": ["STIX"], "size": [10.8, 99]},
   {"role": "keep", "size": [40, 999]},
+  {"role": "cell", "font": ["LightExtended"], "text_re": "^(Clinical|Tips)$", "note": "white box heading"},
   {"role": "keep", "font": ["LightExtended"]},
   {"role": "keep", "font": ["Palatino"], "size": [7.8, 8.2], "note": "reference entries"},
   {"role": "h1", "font": ["Condensed"], "size": [23.5, 24.5]},
@@ -27,7 +28,9 @@
   {"role": "bul", "text_re": "^[•\uf097\uf0a7]"},
   {"role": "keep", "text_re": "Elsevier|eBooks|^[+]$", "size": [10.9, 99]},
   {"role": "h5", "font": ["BoldCondensed"], "size": [10.8, 11.2]},
+  {"role": "num", "font": ["Condensed"], "size": [8.5, 10.8], "text_re": "^[a-h][.]$", "note": "nested list letters"},
   {"role": "num", "font": ["BoldCondensed"], "size": [9.2, 10.8], "text_re": "^([0-9]{1,2}|[A-Z])[.]$", "note": "list numbers"},
+  {"role": "sup", "font": ["Condensed"], "size": [0, 6.6], "text_re": "^[0-9,–°-]+$"},
   {"role": "sup", "font": ["Palatino"], "size": [0, 6.8]},
   {"role": "body", "font": ["Palatino", "STIX"], "size": [9.2, 10.8]}
  ],

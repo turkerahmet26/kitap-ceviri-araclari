@@ -560,6 +560,90 @@
    "category": "medical",
    "aliases": [],
    "notes": ""
+  },
+  {
+   "source": "graft survival",
+   "target": "greft sağkalımı",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "recipient site",
+   "target": "alıcı alan",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "mesh expansion",
+   "target": "ağ genişletme",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "rate-limiting step",
+   "target": "hız sınırlayıcı basamak",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "purse-string",
+   "target": "kese ağzı",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "tailor-tacking",
+   "target": "tailor-tacking",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "nipple-to-fold distance",
+   "target": "meme başı-sulkus mesafesi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "circumareolar",
+   "target": "sirkumareolar",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "circumvertical",
+   "target": "sirkumvertikal",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "poor scarring",
+   "target": "kötü skarlaşma",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "wound breakdown",
+   "target": "yara ayrılması",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "expansion reversal",
+   "target": "genişletme tersinmesi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
   }
  ]
 }

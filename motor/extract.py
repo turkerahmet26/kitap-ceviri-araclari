@@ -101,7 +101,7 @@ def attach_sups(main, sups):
             if s['top'] - 4 < w['top'] < s['top'] + 4 and w['x1'] <= s['x0'] + 2 and s['x0'] - w['x1'] < 6:
                 if best is None or w['x1'] > best['x1']: best = w
         if best is None: continue
-        s['issup'] = True; s['role'] = best['role']
+        s['issup'] = True; s['role'] = best['role']; s['hsize'] = best['size']
         s['bottom'] = best['bottom']; s['top'] = best['top']
         main.append(s)
 
@@ -116,6 +116,14 @@ def main(pdf_path, first, last, out):
     for pn in range(first, last + 1):
         page = pdf.pages[pn - 1]
         W, H = float(page.width), float(page.height)
+        rotch = [c for c in page.chars if not c.get('upright', True) and abs(c['matrix'][1]) > abs(c['matrix'][0])]
+        rotpos = {(round(c['matrix'][4], 1), round(c['matrix'][5], 1)) for c in rotch}
+        rots = []                       # labels turned by 90 degrees: one entry per vertical text line
+        for c in sorted(rotch, key=lambda c: (round(c['matrix'][4]), c['matrix'][5] * (1 if c['matrix'][1] > 0 else -1))):
+            r = next((r for r in rots if abs(r['x'] - c['matrix'][4]) < 1.2 and r['up'] == (c['matrix'][1] > 0) and abs(c['matrix'][5] - r['last']) < 14), None)
+            if r is None: rots.append({'x': c['matrix'][4], 'y0': c['matrix'][5], 'last': c['matrix'][5], 'up': c['matrix'][1] > 0, 'size': round(c['x1'] - c['x0'], 2), 'font': c['fontname'].split('+')[-1], 'text': c['text']})
+            else: r['text'] += c['text']; r['last'] = c['matrix'][5]
+        if rotch: page = page.filter(lambda o: o.get('object_type') != 'char' or o.get('upright', True) or abs(o['matrix'][1]) <= abs(o['matrix'][0]))
         words = page.extract_words(x_tolerance=1, extra_attrs=['fontname', 'size', 'non_stroking_color'], return_chars=True)
         for ch in page.chars:            # bullet glyphs that the font maps to a blank
             if P.get('bullet_fonts') and any(x in ch['fontname'] for x in P['bullet_fonts']) and ch['text'] in '\xa0 ':
@@ -179,7 +187,7 @@ def main(pdf_path, first, last, out):
             for l in lines_of(rw):
                 info[role].append(geom(l['words']))
         # ---- captions: fragments per line, a bold "Figure/Table/Box" starts a block
-        capw = [w for w in words if w['role'] == 'cell' and any(x in FN(w) for x in P['caption']['font']) and P['caption']['size'][0] < w['size'] < P['caption']['size'][1]]
+        capw = [w for w in words if w['role'] == 'cell' and any(x in FN(w) for x in P['caption']['font']) and (P['caption']['size'][0] < w['size'] < P['caption']['size'][1] or w.get('issup') and w.get('hsize', 0) < P['caption']['size'][1])]
         frags = []
         for l in lines_of(capw, tol=1.5):
             grp = [l['words'][0]]
@@ -351,7 +359,7 @@ def main(pdf_path, first, last, out):
                     cur = {'id': f'i{len(items)+1:03d}', 'kind': start['kind'], 'indent': start['indent'], 'src': '', 'segs': []}
                     cur['gap'] = round(gap, 1)
                     if cur['kind'] == 'li':
-                        cur['hang'] = round(indent, 1); cur['marker'] = mk['text'] if mk and re.match(r'[0-9A-Z]', mk['text']) else '•'
+                        cur['hang'] = round(indent, 1); cur['marker'] = mk['text'] if mk and re.match(r'[0-9A-Za-z]', mk['text']) else '•'
                         cur['mx'] = round((mk['x0'] - c0) if mk else 0, 1)
                     items.append(cur)
                 cur['src'] = text if not cur['src'] else join_lines(cur['src'], text)
@@ -367,7 +375,14 @@ def main(pdf_path, first, last, out):
                 for o in page.curves + page.rects:
                     if 0 < o['x0'] - w['x1'] < 14 and abs(o['top'] - w['top']) < 9 and o['x1'] - o['x0'] < 13 and o['bottom'] - o['top'] < 13:
                         info['erase'].append([round(o['x0'] - .6, 1), round(o['top'] - .6, 1), round(o['x1'] + .6, 1), round(o['bottom'] + .6, 1)])
-        info['drop'] = sorted({(round(ch['matrix'][4], 1), round(ch['matrix'][5], 1)) for w in drawn for ch in w['chars']})
+        shapes = [(r['x0'], r['top'], r['x1'], r['bottom']) for r in page.rects + page.curves if 12 < r['x1'] - r['x0'] < 330 and 8 < r['bottom'] - r['top'] < 130]
+        for c_ in info['cells']:            # text centred in a drawn box (flow charts): keep the box
+            bx = [b for b in shapes if b[0] - 1 <= c_['x0'] and b[2] + 1 >= c_['x1'] and b[1] - 2 <= c_['top'] and b[3] + 2 >= c_['bottom']
+                  and abs((b[0] + b[2]) - (c_['x0'] + c_['x1'])) < 7 and abs((b[1] + b[3]) - (c_['top'] + c_['bottom'])) < 9]
+            if bx: c_['box'] = [round(v, 1) for v in min(bx, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))]
+        info['rot'] = [dict(r, id=f'p{pn}_r{i+1}', text=clean(r['text'])) for i, r in enumerate(r for r in rots if LETTERS(r['text']) > 1)]
+        keep_rot = {(round(r['x'], 1)) for r in rots if LETTERS(r['text']) <= 1}
+        info['drop'] = sorted({q for q in rotpos if q[0] not in keep_rot} | {(round(ch['matrix'][4], 1), round(ch['matrix'][5], 1)) for w in drawn for ch in w['chars']})
         pages[pn] = info
     for it in items:
         it['src'] = clean(it['src'])
@@ -386,6 +401,7 @@ def main(pdf_path, first, last, out):
             if info['h1']: f.write(f'<<p{pn}_h1>> {" ".join(r["text"] for r in info["h1"])}\n')
             for i, r in enumerate(info['toc']): f.write(f'<<p{pn}_toc{i+1}>> {r["text"]}\n')
             for c in info['captions']: f.write(f'<<{c["id"]}>> **{c["bold"]}** | {c["rest"]}\n')
+            for c in info['rot']: f.write(f'<<{c["id"]}>> [dikey] {c["text"]}\n')
             for c in info['cells']: f.write(f'<<{c["id"]}>> {c["src"]}\n')
         f.write('\n## BODY\n')
         for it in items:

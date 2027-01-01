@@ -316,23 +316,30 @@ def draw_cells(c, info, T, pn):
         if photo: avail_w = w0 * 1.06
         elif al == 'left': avail_w = max(w0, min(right - x0, w0 * 1.6 + 10) if cell['nlines'] == 1 or label else right - x0)
         else: avail_w = w0 * 1.15; x0 -= w0 * (.075 if al == 'center' else .15)
+        if cell['id'] in T.get('_w', {}): 
+            wl = T['_w'][cell['id']]; wl = wl if isinstance(wl, list) else [wl, None]; avail_w = wl[0]      # hand-set width (and height) limit
+            if al == 'center': x0 = (cell['x0'] + cell['x1']) / 2 - avail_w / 2
         below = info['h']
         for o in cells:
             if o is cell: continue
             if o['top'] >= cell['bottom'] - 1 and o['x0'] < x0 + avail_w and o['x1'] > x0:
                 below = min(below, o['top'])
         avail_h = (cell['bottom'] - cell['top']) + max(0, min(below - cell['bottom'] - 2, cell['size'] * 2.4))
+        if cell['id'] in T.get('_w', {}) and wl[1]: avail_h = wl[1]
         font = sans(cell['font'])
         size = cell['size']
         col = cmyk(cell['color'])
+        box = cell.get('box')
+        if box: al = 'center'; x0 = box[0] + 1.5; avail_w = box[2] - box[0] - 3; avail_h = box[3] - box[1] - 1
         while True:
-            st = ParagraphStyle('c', fontName=font, fontSize=size, leading=size * 1.14, alignment={'left': 0, 'center': 1, 'right': 2}[cell.get('align', 'left')], textColor=col)
+            st = ParagraphStyle('c', fontName=font, fontSize=size, leading=size * 1.14, alignment={'left': 0, 'center': 1, 'right': 2}[al], textColor=col)
             p = Paragraph(esc(tr, link=False), st)
             pw, ph = p.wrap(avail_w, 1000)
             widest = max([pdfmetrics.stringWidth(x, font, size) for x in re.sub(r'<[^>]+>|\*\*', '', tr).split()] or [0])
             if (ph <= avail_h + 0.5 and widest <= avail_w) or size < 5.2: break
             size -= 0.15
-        p.drawOn(c, x0, H - cell['top'] - ph + size * 0.18)
+        if box: p.drawOn(c, x0, H - (box[1] + box[3]) / 2 - ph / 2 + size * .05)
+        else: p.drawOn(c, x0, H - cell['top'] - ph + size * 0.18)
 
 def draw_page(c, pn, L, T, parts):
     info = L['pages'][str(pn)]
@@ -371,6 +378,11 @@ def draw_page(c, pn, L, T, parts):
             size -= 0.1
         p.drawOn(c, cap['x0'], H - cap['top'] - h + size * 0.2)
     draw_cells(c, info, T, pn)
+    for r in info.get('rot', []):
+        tr = T.get(r['id'], r['text']); mid_y = (r['y0'] + r['last']) / 2; fn = sans(r['font']); sz = r['size']
+        L_ = abs(r['last'] - r['y0']) * 1.25 + 10
+        while pdfmetrics.stringWidth(tr, fn, sz) > L_ and sz > 5: sz -= .1
+        c.saveState(); c.translate(r['x'], mid_y); c.rotate(90 if r['up'] else -90); c.setFont(fn, sz); c.setFillColor(black); c.drawCentredString(0, 0, tr); c.restoreState()
     dummy = lambda: canvas.Canvas(io.BytesIO(), pagesize=(W, H))
     items = {it['id']: it for it in L['items']}
     one = lambda fd: make_frames({'h': H, 'frames': [fd]})[0]
@@ -400,9 +412,11 @@ def draw_page(c, pn, L, T, parts):
             ln = f.blPara.lines[-1]
             extra = ln[0] if isinstance(ln, tuple) else ln.extraSpace
             words_ = ln[1] if isinstance(ln, tuple) else ' '.join(getattr(w, 'text', '') for w in ln.words).split()
-            if extra < .22 * wd or len(f.blPara.lines) < 2: break
+            if extra < .13 * wd or len(f.blPara.lines) < 2: break
             ws = parts[iid][si].split(' '); k = len(words_)
-            if k >= len(ws) or re.search(r'[<>*]', ' '.join(ws[-k:])) or it['kind'] == 'li': break
+            bal = lambda t: t.count('**') % 2 == 0 and all(t.count(f'<{g}>') == t.count(f'</{g}>') for g in ('b', 'i', 'sup', 'sub'))
+            while k < len(ws) and not bal(' '.join(ws[-k:])): k += 1
+            if k >= len(ws): break
             parts[iid][si + 1] = ' '.join(ws[-k:]) + ' ' + parts[iid][si + 1]; parts[iid][si] = ' '.join(ws[:-k])
         scales.append(best); lf = 1.0
         for cand in [x / 100 for x in range(118, 100, -2)]:

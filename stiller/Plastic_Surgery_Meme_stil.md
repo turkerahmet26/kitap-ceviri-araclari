@@ -2,7 +2,7 @@
 
 ## Genel
 - Orta mod, orijinal düzen, tıbbi çeviri modu. 754 PDF sayfası. Betikler: motor/ (extract, layout, checks, verify) + profiller/Plastic_Surgery_Meme.json.
-- Bölüm → PDF sayfası (açılış–son kaynak sayfası): 1: 54–66, 2: 67–83, 3: 84–108, 4: 109–130 (doğrulanacak). Basılı/PDF farkı sabit değildir (e-kaynakça sayfaları araya girer).
+- Bölüm → PDF sayfası (açılış–son kaynak sayfası): 1: 54–66, 2: 67–83, 3: 84–108, 4: 109–127 (doğrulanacak). Basılı/PDF farkı sabit değildir (e-kaynakça sayfaları araya girer).
 - Bölüm 1 çıkarımı BREAKS="There are three determinants" ortam değişkeniyle yapıldı. tr.json içindeki _erase anahtarı kalan vektör işaretlerini siler.
 - Bölüm 1 gövde 9,5 pt, Bölüm 2 gövde 10,5 pt (betik otomatik algılar).
 - SECTION → KISIM, CHAPTER → BÖLÜM, SYNOPSIS → ÖZET, Clinical caveats → Klinik uyarılar, References → Kaynaklar, Summary → Özet, Conclusion → Sonuç, "Access the reference list online at" → "Kaynak listesine çevrimiçi erişim:".
@@ -22,15 +22,19 @@ ADM aselüler dermal matriks; AD areola çapı; ALCL anaplastik büyük hücreli
 - B2: "device’rather", "silicon" (silicone), "mandril" (mandrel), Şekil 2.4 "or" (of). "ammonium carbide" kuşkulu (carbonate?), aynen çevrildi.
 
 - B3: "triatic" (ptotic), "exciting" (existing), "a traumatic" (atraumatic), "braded", "tejp". Kontrol: Şekil 3.10 "205 (105 cm)" (10,5 olmalı?), "tragion", "absorbable nylon".
+- B4: "mico-cavities", "waisted motion", "facia", "angle of Lewis" (Louis).
+- B5: "intercoastal", "cuff-off tissue", "taught".
 
 ## Bölüm başlıkları
-1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme
+1 Estetik meme hastasında ameliyat öncesi değerlendirme ve planlama; 2 Meme implantlarının güncel durumu; 3 İmplantlarla primer meme büyütme; 4 Otolog yağ transferi: temel ilkeler ve meme büyütmede uygulanması; 5 Büyütme mastopeksisi
 
 ## Kullanıcı kararları (2027-01-01)
 - Emin olunmayan her söz öbeğinin İngilizcesi metinde parantez içinde verilir; kaynak hatası notları şekil etiketleri dahil metnin içinde kalır (kullanıcı raporları pek okumuyor).
 - US/USA/UK dahil kısaltmalar İngilizce kalır.
 - Onaylı terimler: doku ekspanderi; meme tabanı (footprint); bottoming out, double-bubble, sizer İngilizce kalır. Her bölümde ilk geçişte "pürtüklü (tekstüre, textured)", "düz (düz yüzeyli, smooth)", "dalgalanma (rippling)"; İngilizce kalanlarda ilk geçişte Türkçe açıklama parantezde.
+- B4–5 terimleri: fat graft survival = yağ grefti sağkalımı; mesh expansion = ağ genişletme; Rigottomy = Rigottomi; jackhammering = darbeli hareket; scaffold = iskelet; recipient site = alıcı alan; expansion reversal = genişletme tersinmesi; purse-string = kese ağzı dikişi; limb = kol; pillar = sütun; tailor-tacking, cookie-cutter, hitch stitch, wagon-wheel İngilizce kalır (ilk geçişte açıklama); insizyon adları (owl, smile, sailboat) İngilizce + açıklama; areola = areola; superior/inferior (süperior değil).
 
 ## Kullanım günlüğü
 - 2027-01-01: başlangıç oturum %0–25, haftalık %0–25; Bölüm 1–2 (PDF 54–83) çevrildi, alt ajan yok. Sonraki: Bölüm 3 (PDF 84).
 - 2027-01-01: Bölüm 1–2 terim onayına göre güncellendi, Bölüm 3 çevrildi. Sonraki: Bölüm 4 (PDF 109).
+- 2027-01-01: Bölüm 4–5 çevrildi. Sonraki: Bölüm 6 (PDF 144).
