@@ -362,7 +362,7 @@ def main(pdf_path, first, last, out):
                 elif gap > 4 or not prevfull:
                     start = {'kind': 'p', 'indent': False}
                 if start and os.environ.get('JOIN') and text.startswith(tuple(os.environ['JOIN'].split('|'))): start = None      # force: not a new paragraph
-                if start is None and BREAKS and text.startswith(tuple(BREAKS)): start = {'kind': 'p', 'indent': False}
+                if start is None and BREAKS and text.startswith(tuple(BREAKS)): start = {'kind': 'p', 'indent': indent > 3}
                 if start:
                     cur = {'id': f'i{len(items)+1:03d}', 'kind': start['kind'], 'indent': start['indent'], 'src': '', 'segs': []}
                     cur['gap'] = round(gap, 1)
