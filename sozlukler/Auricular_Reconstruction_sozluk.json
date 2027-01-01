@@ -1,0 +1,1291 @@
+{
+ "book": "Auricular Reconstruction (Firmin, Dusseldorp, Marchac)",
+ "terms": [
+  {
+   "source": "framework",
+   "target": "çatı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin approach",
+   "target": "deri yaklaşımı",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin pocket",
+   "target": "deri cebi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin-only incision",
+   "target": "yalnızca deri insizyonu",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transfixion incision",
+   "target": "transfiksiyon insizyonu",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "backcut",
+   "target": "geriye doğru kesi (backcut)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "adhesion",
+   "target": "adezyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "remnant",
+   "target": "kalıntı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "microtia",
+   "target": "mikrotia",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "helix",
+   "target": "heliks",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "",
+   "aliases_tr": [
+    "heliks"
+   ]
+  },
+  {
+   "source": "root of the helix",
+   "target": "heliks kökü",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "helical root",
+   "target": "heliks kökü",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "antihelix",
+   "target": "antiheliks",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tragus",
+   "target": "tragus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "antitragus",
+   "target": "antitragus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intertragal notch",
+   "target": "intertragal çentik",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "concha",
+   "target": "konka",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "",
+   "aliases_tr": [
+    "konka"
+   ]
+  },
+  {
+   "source": "conchal bowl",
+   "target": "konkal çanak (conchal bowl)",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "uncertain",
+   "aliases_tr": [
+    "konkal çana"
+   ]
+  },
+  {
+   "source": "conchal cartilage",
+   "target": "konkal kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lobule",
+   "target": "lobül",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "projection piece",
+   "target": "projeksiyon parçası",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "costal cartilage",
+   "target": "kostal kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rib cartilage",
+   "target": "kaburga kıkırdağı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "synchondrosis",
+   "target": "sinkondroz",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fibrocartilage",
+   "target": "fibröz kıkırdak",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "retroauricular sulcus",
+   "target": "retroauriküler sulkus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "temporoparietal fascial flap",
+   "target": "temporoparietal fasya flebi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "composite graft",
+   "target": "kompozit greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hemifacial microsomia",
+   "target": "hemifasiyal mikrozomi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin necrosis",
+   "target": "deri nekrozu",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hairline",
+   "target": "saç çizgisi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "scar",
+   "target": "skar",
+   "category": "disease",
+   "aliases": [],
+   "notes": "",
+   "aliases_tr": [
+    "skar"
+   ]
+  },
+  {
+   "source": "resorbable suture",
+   "target": "emilebilir sütür",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "commandment",
+   "target": "emir",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lobular-type",
+   "target": "lobüler tip",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "conchal-type",
+   "target": "konkal tip",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "prominent ear",
+   "target": "kepçe kulak",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "otoplasty",
+   "target": "otoplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Z-plasty",
+   "target": "Z-plasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "auditory canal",
+   "target": "işitme kanalı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin laxity",
+   "target": "deri laksitesi",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "autologous",
+   "target": "otolog",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "wire suture",
+   "target": "tel sütür",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "perichondrium",
+   "target": "perikondriyum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ossification",
+   "target": "ossifikasyon",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial temporal artery",
+   "target": "yüzeyel temporal arter",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "suction drain",
+   "target": "aspiratif dren",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "burr",
+   "target": "frez",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rugine",
+   "target": "rujin (rugine)",
+   "category": "device",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "scaphoid fossa",
+   "target": "skafoid fossa",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "triangular fossa",
+   "target": "triangüler fossa",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "landmark",
+   "target": "işaret noktası",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rectus abdominis",
+   "target": "rektus abdominis",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pleura",
+   "target": "plevra",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pneumothorax",
+   "target": "pnömotoraks",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "horizontal mattress suture",
+   "target": "horizontal matris sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "silicone block",
+   "target": "silikon blok",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "external auditory meatus",
+   "target": "dış işitme meatusu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lateral canthus",
+   "target": "lateral kantus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Pearl",
+   "target": "İpucu",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin envelope",
+   "target": "deri örtüsü",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dorsum of the nose",
+   "target": "burun sırtı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "split-thickness skin graft",
+   "target": "ayrık kalınlıkta deri grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "split skin graft",
+   "target": "ayrık kalınlıkta deri grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "full-thickness skin graft",
+   "target": "tam kalınlıkta deri grefti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "donor site",
+   "target": "donör alan",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "scalp",
+   "target": "saçlı deri",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hair follicle",
+   "target": "kıl folikülü",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "galeal fascia",
+   "target": "galeal fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "subgaleal fascia",
+   "target": "subgaleal fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "innominate fascia",
+   "target": "innominat fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep temporal fascia",
+   "target": "derin temporal fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "temporal aponeurosis",
+   "target": "temporal aponevroz",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "temporofascial flap",
+   "target": "temporofasyal flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mastoid fascial flap",
+   "target": "mastoid fasya flebi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "random-pattern flap",
+   "target": "rastgele paternli flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "harmonic scalpel",
+   "target": "harmonik bistüri",
+   "category": "device",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "dermatome",
+   "target": "dermatom",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "setback otoplasty",
+   "target": "geriye alma otoplastisi (setback otoplasty)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "bolster suture",
+   "target": "destek sütürü (bolster suture)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "tunnel technique",
+   "target": "tünel tekniği",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cartilage block",
+   "target": "kıkırdak blok",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dog-ear",
+   "target": "köpek kulağı deformitesi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin expansion",
+   "target": "deri ekspansiyonu",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "expander",
+   "target": "ekspander",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "undermining",
+   "target": "alttan serbestleştirme",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "elevate (ear)",
+   "target": "eleve etmek",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sculpt / carve",
+   "target": "yontmak / oymak",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hemifacial microsomia (HFM)",
+   "target": "hemifasiyal mikrozomi (HFM)",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sideburn",
+   "target": "favori",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "chondroepidermal pouch",
+   "target": "kondroepidermal poş",
+   "category": "disease",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "pathognomonic",
+   "target": "patognomonik",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anotia",
+   "target": "anotia",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bone-anchored hearing aid",
+   "target": "kemiğe sabitlenen işitme cihazı",
+   "category": "device",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "abutment",
+   "target": "dayanak (abutment)",
+   "category": "device",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "neural crest",
+   "target": "nöral krest",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "choanal atresia",
+   "target": "koanal atrezi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "scapha",
+   "target": "skafa",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin hook",
+   "target": "deri çengeli",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Z-plasty limb",
+   "target": "Z-plasti kolu",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mastoid skin flap",
+   "target": "mastoid deri flebi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "low type 2",
+   "target": "alçak tip 2",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "high type 2",
+   "target": "yüksek tip 2",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "point of implantation",
+   "target": "implantasyon noktası",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "small conchal type",
+   "target": "küçük konkal tip",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "excess skin",
+   "target": "fazla deri",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fat graft",
+   "target": "yağ greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "coronal approach",
+   "target": "koronal yaklaşım",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "borderline case",
+   "target": "sınırda olgu",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ectopic remnants",
+   "target": "ektopik kalıntı",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "low hairline",
+   "target": "düşük saç çizgisi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tissue expander",
+   "target": "doku ekspanderi",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fat grafting",
+   "target": "yağ greftleme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pseudomeatus",
+   "target": "psödomeatus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neomeatus",
+   "target": "neomeatus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Kirkham technique",
+   "target": "Kirkham tekniği",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "aural atresia",
+   "target": "aural atrezi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "canal atresia",
+   "target": "kanal atrezisi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "atresiaplasty",
+   "target": "atreziaplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "bone conduction",
+   "target": "kemik iletimli",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "middle ear implant",
+   "target": "orta kulak implantı",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cholesteatoma",
+   "target": "kolesteatom",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "spare parts surgery",
+   "target": "yedek parça cerrahisi (spare parts surgery)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "epidermal tract",
+   "target": "epidermal trakt",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "complementary stage",
+   "target": "tamamlayıcı aşama",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "indirect expansion",
+   "target": "indirekt ekspansiyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "direct expansion",
+   "target": "direkt ekspansiyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "motor vehicle accident",
+   "target": "motorlu taşıt kazası",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "chondritis",
+   "target": "kondrit",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anatomic subunit",
+   "target": "anatomik alt birim",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "occipital artery",
+   "target": "oksipital arter",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "free flap",
+   "target": "serbest flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "burn scar alopecia",
+   "target": "yanık skarı alopesisi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "reimplantation",
+   "target": "reimplantasyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "venous congestion",
+   "target": "venöz konjesyon",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "arteriovenous malformation",
+   "target": "arteriyovenöz malformasyon",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "epidermolysis bullosa",
+   "target": "epidermolizis bülloza",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "double type 2",
+   "target": "çift tip 2",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "stent",
+   "target": "stent",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "prosthesis",
+   "target": "protez",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "incisura",
+   "target": "insisura",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "secondary intention",
+   "target": "sekonder iyileş",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "subdermal plexus",
+   "target": "subdermal pleksus",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "keloid",
+   "target": "keloid",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "extrusion",
+   "target": "ekstrüzyon",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dehiscence",
+   "target": "dehisans",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "canalplasty",
+   "target": "kanalplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "facial nerve",
+   "target": "fasiyal sinir",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anaplastologist",
+   "target": "anaplastolog",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "osteointegrated implant",
+   "target": "osseointegre implant",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pillar",
+   "target": "dayanak çubuğu (pillar)",
+   "category": "device",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "healing cap",
+   "target": "iyileşme başlığı",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fixation bar",
+   "target": "tespit barı",
+   "category": "device",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "granulating tissue",
+   "target": "granülasyon dokusu",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lifeboat procedure",
+   "target": "kurtarma işlemi",
+   "category": "phrase",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "skin potential",
+   "target": "deri potansiyeli",
+   "category": "phrase",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "advancement flap",
+   "target": "ilerletme flebi",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "conchal graft",
+   "target": "konkal greft",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "partial defect",
+   "target": "parsiyel defekt",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "upper third",
+   "target": "üst üçte bir",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "middle third",
+   "target": "orta üçte bir",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lower third",
+   "target": "alt üçte bir",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tubed pedicle flap",
+   "target": "tüp pediküllü flep",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "microtrauma",
+   "target": "mikrotravma",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "unfolded helix",
+   "target": "açılmış heliks",
+   "category": "disease",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "constricted ear",
+   "target": "konstrikte kulak",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bolster sutures",
+   "target": "destek sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cryptotia",
+   "target": "kriptotia",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Stahl",
+   "target": "Stahl",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin tag",
+   "target": "deri takısı (skin tag)",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cleft lobule",
+   "target": "yarık lobül",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "plication",
+   "target": "plikasyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "valgus of the concha",
+   "target": "konka valgusu",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "wedge excision",
+   "target": "kama eksizyon",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Musgrave technique",
+   "target": "Musgrave tekniği",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "conchal hypertrophy",
+   "target": "konka hipertrofisi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tail of the antihelix",
+   "target": "antiheliksin kuyruğu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anterior scoring",
+   "target": "anterior çizme (anterior scoring)",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "posterior auricular muscle",
+   "target": "posterior auriküler kas",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "overset-back ear",
+   "target": "aşırı geriye alınmış kulak",
+   "category": "disease",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "lobule reduction",
+   "target": "lobül küçültme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "scapha reduction",
+   "target": "skafa küçültme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  }
+ ]
+}

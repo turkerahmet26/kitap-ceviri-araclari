@@ -1,0 +1,278 @@
+{
+ "version": 2,
+ "terms": [
+  {
+   "source": "immediate breast reconstruction",
+   "target": "eş zamanlı meme rekonstrüksiyonu",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "direct-to-implant",
+   "target": "direkt implantla",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "dermal flap",
+   "target": "dermal flep",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "dermal sling",
+   "target": "dermal askı",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "mesh",
+   "target": "meş",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "acellular dermal matrix (ADM)",
+   "target": "aselüler dermal matriks (ADM)",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "skin-sparing",
+   "target": "deri koruyucu",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "nipple-sparing",
+   "target": "meme başı koruyucu",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "skin envelope",
+   "target": "deri zarfı",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "Wise pattern",
+   "target": "Wise paterni",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "inframammary fold (IMF)",
+   "target": "inframammaryan kıvrım (IMF)",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "breast meridian",
+   "target": "meme meridyeni",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "sternal notch",
+   "target": "sternal çentik",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "breast footprint",
+   "target": "meme tabanı",
+   "aliases": [],
+   "category": "medical",
+   "notes": "uncertain"
+  },
+  {
+   "source": "back-cut",
+   "target": "geri kesi",
+   "aliases": [],
+   "category": "medical",
+   "notes": "uncertain"
+  },
+  {
+   "source": "lower pole",
+   "target": "alt pol",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "T-junction",
+   "target": "T bileşkesi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "mastectomy flap",
+   "target": "mastektomi flebi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "nipple-areola graft",
+   "target": "meme başı-areola grefti",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "nipple areolar complex (NAC)",
+   "target": "meme başı-areola kompleksi (NAC)",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "free nipple graft",
+   "target": "serbest meme başı grefti",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "bolster dressing",
+   "target": "bolster pansuman",
+   "aliases": [],
+   "category": "medical",
+   "notes": "uncertain"
+  },
+  {
+   "source": "risk reducing mastectomy",
+   "target": "risk azaltıcı mastektomi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "symmetrizing mastopexy",
+   "target": "simetri sağlayıcı mastopeksi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "breast conserving surgery",
+   "target": "meme koruyucu cerrahi",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "expander",
+   "target": "ekspander",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "macromastia",
+   "target": "makromasti",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "ptotic",
+   "target": "pitotik",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "epidermolysis",
+   "target": "epidermoliz",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "late seroma",
+   "target": "geç serom",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "capsular contracture",
+   "target": "kapsüler kontraktür",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "wound dehiscence",
+   "target": "yara ayrışması",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "wound breakdown",
+   "target": "yara açılması",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "graft take",
+   "target": "greftin tutunması",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "tumescent",
+   "target": "tümesan",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "subpectoral pocket",
+   "target": "subpektoral cep",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "pectoral nerve block",
+   "target": "pektoral sinir bloğu",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "suction drain",
+   "target": "aspiratif dren",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  },
+  {
+   "source": "specimen",
+   "target": "spesmen",
+   "aliases": [],
+   "category": "medical",
+   "notes": ""
+  }
+ ]
+}

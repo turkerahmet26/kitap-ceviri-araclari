@@ -1,0 +1,3125 @@
+{
+ "book": "Ferraro's Fundamentals of Maxillofacial Surgery, 2nd ed. (Springer 2015)",
+ "terms": [
+  {
+   "source": "pharyngeal arch",
+   "target": "faringeal ark",
+   "category": "medical",
+   "aliases": [
+    "branchial arch"
+   ],
+   "notes": ""
+  },
+  {
+   "source": "branchial arch",
+   "target": "brankiyal ark",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pharyngeal groove",
+   "target": "faringeal oluk",
+   "category": "medical",
+   "aliases": [
+    "pharyngeal grove"
+   ],
+   "notes": ""
+  },
+  {
+   "source": "pharyngeal pouch",
+   "target": "faringeal cep",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "prominence",
+   "target": "çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "swelling",
+   "target": "kabarıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": "embriyolojide kabarıntı; klinik bağlamda şişlik"
+  },
+  {
+   "source": "maxillary prominence",
+   "target": "maksiller çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mandibular prominence",
+   "target": "mandibular çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "frontonasal prominence",
+   "target": "frontonazal çıkıntı",
+   "category": "medical",
+   "aliases": [
+    "frontonasal process"
+   ],
+   "notes": ""
+  },
+  {
+   "source": "medial nasal prominence",
+   "target": "medial nazal çıkıntı",
+   "category": "medical",
+   "aliases": [
+    "medial nasal process"
+   ],
+   "notes": ""
+  },
+  {
+   "source": "lateral nasal prominence",
+   "target": "lateral nazal çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "palatine process",
+   "target": "palatin çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "palatal shelves",
+   "target": "damak rafları",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "primary palate",
+   "target": "primer damak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "secondary palate",
+   "target": "sekonder damak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hard palate",
+   "target": "sert damak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "soft palate",
+   "target": "yumuşak damak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "incisive foramen",
+   "target": "insiziv foramen",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "premaxilla",
+   "target": "premaksilla",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "primitive streak",
+   "target": "primitif çizgi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "prechordal plate",
+   "target": "prekordal plak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "notochord",
+   "target": "notokord",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neural tube",
+   "target": "nöral tüp",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neural crest",
+   "target": "nöral krista",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "yolk sac",
+   "target": "yolk kesesi",
+   "category": "medical",
+   "aliases": [
+    "yolk sack"
+   ],
+   "notes": ""
+  },
+  {
+   "source": "bilaminar embryo",
+   "target": "bilaminar embriyo",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "trilaminar embryo",
+   "target": "trilaminar embriyo",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "membranous ossification",
+   "target": "membranöz ossifikasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "endochondral ossification",
+   "target": "endokondral ossifikasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cranial vault",
+   "target": "kraniyal kubbe",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cranial base",
+   "target": "kafa tabanı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "suture",
+   "target": "sütür",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fontanelle",
+   "target": "fontanel",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "craniosynostosis",
+   "target": "kraniyosinostoz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "synostosis",
+   "target": "sinostoz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "calvarial",
+   "target": "kalvarial",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "encephalocele",
+   "target": "ensefalosel",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Meckel cartilage",
+   "target": "Meckel kıkırdağı",
+   "category": "medical",
+   "aliases": [
+    "Meckel's cartilage"
+   ],
+   "notes": ""
+  },
+  {
+   "source": "Reichert's cartilage",
+   "target": "Reichert kıkırdağı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "philtrum",
+   "target": "filtrum",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "philtral column",
+   "target": "filtral kolon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Cupid's bow",
+   "target": "Cupid yayı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal placode",
+   "target": "nazal plakod",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasal pit",
+   "target": "nazal çukur",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasolacrimal groove",
+   "target": "nazolakrimal oluk",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Clinical Correlate",
+   "target": "Klinik Bağlantı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "optic cup",
+   "target": "optik kadeh",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "optic stalk",
+   "target": "optik sap",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ciliary body",
+   "target": "siliyer cisim",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "congenital ptosis",
+   "target": "konjenital pitozis",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "strabismus",
+   "target": "şaşılık (strabismus)",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "amblyopia",
+   "target": "ambliyopi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "otic placode",
+   "target": "otik plakod",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "otocyst",
+   "target": "otokist",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cochlear duct",
+   "target": "koklear kanal",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Eustachian tube",
+   "target": "östaki borusu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tympanic membrane",
+   "target": "timpanik membran",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ossicles",
+   "target": "kemikçikler",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hillocks",
+   "target": "tepecikler",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Stahl's ear deformity",
+   "target": "Stahl kulağı deformitesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cryptotia",
+   "target": "kriptotia",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "microtia",
+   "target": "mikrotia",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anotia",
+   "target": "anotia",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cleft lip",
+   "target": "yarık dudak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cleft palate",
+   "target": "yarık damak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "terminal sulcus",
+   "target": "sulkus terminalis",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "foramen cecum",
+   "target": "foramen çekum",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hypoglossal nerve",
+   "target": "hipoglossal sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "glossopharyngeal nerve",
+   "target": "glossofaringeal sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "facial nerve",
+   "target": "fasiyal sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "trigeminal nerve",
+   "target": "trigeminal sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cranial nerve",
+   "target": "kraniyal sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "muscles of mastication",
+   "target": "çiğneme kasları",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "muscles of facial expression",
+   "target": "mimik kasları",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Fig.",
+   "target": "Şekil",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Table",
+   "target": "Tablo",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Bibliography",
+   "target": "Kaynakça",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "References",
+   "target": "Kaynaklar",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "embryology",
+   "target": "embriyoloji",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fertilization",
+   "target": "fertilizasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "trophoblast",
+   "target": "trofoblast",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "embryoblast",
+   "target": "embriyoblast",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "blastocyst",
+   "target": "blastokist",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hypotelorbitism",
+   "target": "hipotelorbitizm (hypotelorbitism)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "superior orbital fissure",
+   "target": "superior orbital fissür",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inferior orbital fissure",
+   "target": "inferior orbital fissür",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pterygopalatine fossa",
+   "target": "pterigopalatin fossa",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sphenopalatine ganglion",
+   "target": "sfenopalatin gangliyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "gasserian ganglion",
+   "target": "Gasser gangliyonu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "supratrochlear nerve",
+   "target": "supratroklear sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "supraorbital nerve",
+   "target": "supraorbital sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "infraorbital nerve",
+   "target": "infraorbital sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasociliary nerve",
+   "target": "nazosiliyer sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "auriculotemporal nerve",
+   "target": "aurikülotemporal sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "chorda tympani",
+   "target": "korda timpani",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inferior alveolar nerve",
+   "target": "inferior alveolar sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "marginal mandibular nerve",
+   "target": "marjinal mandibular sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "greater auricular nerve",
+   "target": "büyük aurikular sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pterygoid plate",
+   "target": "pterigoid lamina",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "external acoustic meatus",
+   "target": "dış akustik meatus",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "buccal fat pad",
+   "target": "bukkal yağ yastığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep temporal fascia",
+   "target": "derin temporal fasya",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial musculoaponeurotic system",
+   "target": "yüzeyel muskuloaponörotik sistem",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep cervical fascia",
+   "target": "derin servikal fasya",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "parotid gland",
+   "target": "parotis bezi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Stensen's duct",
+   "target": "Stensen kanalı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Wharton's duct",
+   "target": "Wharton kanalı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "buccinator",
+   "target": "bukkinatör",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pterygomandibular raphe",
+   "target": "pterigomandibular rafe",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cribriform plate",
+   "target": "kribriform lamina",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "perpendicular plate",
+   "target": "perpendiküler lamina",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "uncinate process",
+   "target": "unsinat çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "medial canthal ligament",
+   "target": "medial kantal ligament",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dacryocystorhinostomy",
+   "target": "dakriyosistorinostomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tarsal plate",
+   "target": "tarsal plak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Operating Notes",
+   "target": "Ameliyat Notları",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Operative Notes",
+   "target": "Ameliyat Notları",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "investing layer",
+   "target": "sarıcı tabaka",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "strap muscles",
+   "target": "kayış kasları",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "roofing fascia",
+   "target": "çatı fasyası",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "enamel",
+   "target": "mine",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dentin",
+   "target": "dentin",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cementum",
+   "target": "sement",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pulp",
+   "target": "pulpa",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cementoenamel junction",
+   "target": "mine-sement sınırı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "periodontium",
+   "target": "periodonsiyum",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Sharpey's fibers",
+   "target": "Sharpey lifleri",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "gingiva",
+   "target": "dişeti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "attached gingiva",
+   "target": "yapışık dişeti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mucogingival junction",
+   "target": "mukogingival birleşim",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cuspid",
+   "target": "kanin",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bicuspid",
+   "target": "premolar",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cusp",
+   "target": "tüberkül",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mamelons",
+   "target": "mamelon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deciduous dentition",
+   "target": "süt dentisyonu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "eruption",
+   "target": "sürme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "arch bar",
+   "target": "ark barı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "curve of Spee",
+   "target": "Spee eğrisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "freeway space",
+   "target": "serbest aralık",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "centric relation",
+   "target": "sentrik ilişki",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "centric occlusion",
+   "target": "sentrik oklüzyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "malocclusion",
+   "target": "maloklüzyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "crossbite",
+   "target": "çapraz kapanış",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "open bite",
+   "target": "açık kapanış",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep bite",
+   "target": "derin kapanış",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Angle's classification",
+   "target": "Angle sınıflaması",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "crowding",
+   "target": "çapraşıklık",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lip incompetence",
+   "target": "dudak yetersizliği",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "vertical maxillary excess",
+   "target": "vertikal maksiller fazlalık",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "drop wires",
+   "target": "sarkıtılan teller",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "terminal hinge position",
+   "target": "terminal menteşe konumu",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "Brodie bite",
+   "target": "Brodie kapanışı",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "zygomatic buttress",
+   "target": "zigomatik payanda",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "natural head position",
+   "target": "doğal baş pozisyonu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Frankfort horizontal",
+   "target": "Frankfort horizontal düzlemi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "facial thirds",
+   "target": "yüz üçte birleri",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "rule of fifths",
+   "target": "beşte birler kuralı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "palpebral fissure",
+   "target": "palpebral fissür",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intercanthal distance",
+   "target": "interkantal mesafe",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alar base",
+   "target": "alar taban",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasofrontal angle",
+   "target": "nazofrontal açı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasolabial angle",
+   "target": "nazolabial açı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "labiomental angle",
+   "target": "labiomental açı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mentocervical angle",
+   "target": "mentoservikal açı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "brow ptosis",
+   "target": "kaş pitozu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dermatochalasis",
+   "target": "dermatokalazi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "margin reflex distance",
+   "target": "marjin refleks mesafesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nasolabial fold",
+   "target": "nazolabial kıvrım",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "columella",
+   "target": "kolumella",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "regional anesthesia",
+   "target": "rejyonel anestezi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "local anesthetic",
+   "target": "lokal anestezik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "peripheral nerve block",
+   "target": "periferik sinir bloğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "monitored anesthesia care",
+   "target": "monitörize anestezi bakımı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "field block",
+   "target": "alan bloğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "local anesthetic systemic toxicity",
+   "target": "lokal anestezik sistemik toksisitesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lipid emulsion",
+   "target": "lipid emülsiyonu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "methemoglobinemia",
+   "target": "metemoglobinemi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inferior alveolar nerve block",
+   "target": "inferior alveolar sinir bloğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial cervical plexus block",
+   "target": "yüzeyel servikal pleksus bloğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep cervical plexus block",
+   "target": "derin servikal pleksus bloğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mental nerve",
+   "target": "mental sinir",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "trigeminal neuralgia",
+   "target": "trigeminal nevralji",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "jowl",
+   "target": "jowl (gıdı)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "gummy smile",
+   "target": "dişeti gülümsemesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lag screw",
+   "target": "lag vida",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "gliding hole",
+   "target": "kayma deliği",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pilot hole",
+   "target": "pilot delik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "self-tapping screw",
+   "target": "kendinden kılavuzlu vida",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "self-drilling screw",
+   "target": "kendinden delen vida",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "locking plate",
+   "target": "kilitli plak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "non-locking plate",
+   "target": "kilitlemesiz plak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "countersink",
+   "target": "havşa",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Ivy loops",
+   "target": "Ivy halkaları",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tension band",
+   "target": "gerilim bandı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "stress shielding",
+   "target": "gerilme kalkanı etkisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "load sharing",
+   "target": "yük paylaşımı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "load bearing",
+   "target": "yük taşıma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "maxillomandibular fixation",
+   "target": "maksillomandibular fiksasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "comminuted fracture",
+   "target": "parçalı kırık",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "nonunion",
+   "target": "kaynamama",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "malunion",
+   "target": "hatalı kaynama",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "delayed union",
+   "target": "kaynama gecikmesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cone beam computed tomography",
+   "target": "konik ışınlı bilgisayarlı tomografi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "computed tomography",
+   "target": "bilgisayarlı tomografi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "magnetic resonance imaging",
+   "target": "manyetik rezonans görüntüleme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lateral cephalometric projection",
+   "target": "lateral sefalometrik projeksiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "radiopaque",
+   "target": "radyoopak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "radiolucent",
+   "target": "radyolusent",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "field of view",
+   "target": "görüş alanı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "gantry",
+   "target": "gantri",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "additive manufacturing",
+   "target": "eklemeli üretim",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "cortical bone",
+   "target": "kortikal kemik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cancellous bone",
+   "target": "kansellöz kemik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "corticocancellous",
+   "target": "kortikokansellöz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "periosteum",
+   "target": "periost",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "osteoinduction",
+   "target": "osteoindüksiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "osteoconduction",
+   "target": "osteokondüksiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "osseointegration",
+   "target": "osseointegrasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "distraction osteogenesis",
+   "target": "distraksiyon osteogenezi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "autograft",
+   "target": "otogreft",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "allograft",
+   "target": "allogreft",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "xenograft",
+   "target": "ksenogreft",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "demineralized bone matrix",
+   "target": "demineralize kemik matriksi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bone morphogenetic protein",
+   "target": "kemik morfogenetik proteini",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "iliac crest",
+   "target": "iliak krista",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "calvarium",
+   "target": "kalvaryum",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pericranium",
+   "target": "perikranyum",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "costochondral graft",
+   "target": "kostokondral greft",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "donor site",
+   "target": "donör alan",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bur",
+   "target": "frez",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "creeping substitution",
+   "target": "sürünerek yer değiştirme",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "inner table",
+   "target": "iç tabula",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "cranioplasty",
+   "target": "kraniyoplasti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "calcium phosphate cement",
+   "target": "kalsiyum fosfat çimentosu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hydroxyapatite",
+   "target": "hidroksiapatit",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tricalcium phosphate",
+   "target": "trikalsiyum fosfat",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bioactive glass",
+   "target": "biyoaktif cam",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "methyl methacrylate",
+   "target": "metil metakrilat",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "porous polyethylene",
+   "target": "poröz polietilen",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "primary survey",
+   "target": "birincil değerlendirme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Advanced Trauma Life Support",
+   "target": "İleri Travma Yaşam Desteği",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cricothyroidotomy",
+   "target": "krikotiroidotomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tracheostomy",
+   "target": "trakeostomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "entrapment",
+   "target": "sıkışma (entrapment)",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "telecanthus",
+   "target": "telekantus",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "step-off",
+   "target": "basamaklanma",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "pneumocephalus",
+   "target": "pnömosefali",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "septal hematoma",
+   "target": "septal hematom",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "raccoon eyes",
+   "target": "rakun gözü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Battle's sign",
+   "target": "Battle belirtisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "forced duction test",
+   "target": "zorlu duksiyon testi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "alveolar process",
+   "target": "alveolar çıkıntı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "luxation",
+   "target": "luksasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "avulsion",
+   "target": "avülsiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intrusion",
+   "target": "intrüzyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "orthopantomogram",
+   "target": "ortopantomogram",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dentulous",
+   "target": "dişli",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "edentulous",
+   "target": "dişsiz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pterygomasseteric sling",
+   "target": "pterigomasseterik askı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "symphysis",
+   "target": "simfiz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "parasymphysis",
+   "target": "parasimfiz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "subcondylar",
+   "target": "subkondiler",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intermaxillary fixation",
+   "target": "intermaksiller fiksasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "circummandibular wire",
+   "target": "sirkummandibular tel",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "reconstruction plate",
+   "target": "rekonstrüksiyon plağı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "piriform aperture",
+   "target": "apertura piriformis",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bridle wire",
+   "target": "geçici bağlama teli (bridle wire)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "degloving",
+   "target": "soyulma yaralanması (degloving)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "secondary survey",
+   "target": "ikincil değerlendirme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "reconstructive ladder",
+   "target": "rekonstrüktif merdiven",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "healing by secondary intention",
+   "target": "sekonder iyileşme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "galea aponeurotica",
+   "target": "galea aponörotika",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tissue expansion",
+   "target": "doku genişletme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "free tissue transfer",
+   "target": "serbest doku transferi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "relative afferent pupillary defect",
+   "target": "rölatif afferent pupiller defekt",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "vermilion border",
+   "target": "vermilyon sınırı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "relaxed skin tension lines",
+   "target": "gevşek deri gerilim çizgileri",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cross-face nerve graft",
+   "target": "çapraz yüz sinir grefti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "synkinesis",
+   "target": "sinkinezi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neurorrhaphy",
+   "target": "nörorafi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sialocele",
+   "target": "siyalosel",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cauliflower ear",
+   "target": "karnabahar kulak",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "galeal scoring",
+   "target": "galeal çentikleme",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "white roll",
+   "target": "beyaz rulo",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "buttress",
+   "target": "payanda",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "midface",
+   "target": "orta yüz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Le Fort fracture",
+   "target": "Le Fort kırığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "zygomaticomaxillary complex",
+   "target": "zigomatikomaksiller kompleks",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mucoperiosteum",
+   "target": "mukoperiost",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "enophthalmos",
+   "target": "enoftalmi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "saddle nose deformity",
+   "target": "semer burun deformitesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "submucous resection",
+   "target": "submukoz rezeksiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "septorhinoplasty",
+   "target": "septorinoplasti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "epiphora",
+   "target": "epifora",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "zygoma",
+   "target": "zigoma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "zygomatic arch",
+   "target": "zigomatik ark",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "frontozygomatic suture",
+   "target": "frontozigomatik sütür",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "orbital floor",
+   "target": "orbita tabanı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "orbital rim",
+   "target": "orbita kenarı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "diplopia",
+   "target": "diplopi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "subciliary incision",
+   "target": "subsiliyer insizyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transconjunctival incision",
+   "target": "transkonjonktival insizyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "coronal incision",
+   "target": "koronal insizyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ectropion",
+   "target": "ektropiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "quadripod fracture",
+   "target": "kuadripod kırık",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "jug handle",
+   "target": "testi kulpu (jug handle)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "nasoorbitoethmoid",
+   "target": "nazo-orbito-etmoid",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "medial canthal tendon",
+   "target": "medial kantal tendon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transnasal canthopexy",
+   "target": "transnazal kantopeksi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lacrimal sac",
+   "target": "lakrimal kese",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hypertelorism",
+   "target": "hipertelorizm",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anosmia",
+   "target": "anozmi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "titanium mesh",
+   "target": "titanyum ağ",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "retrobulbar hematoma",
+   "target": "retrobulber hematom",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "coronal approach",
+   "target": "koronal yaklaşım",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bowstring test",
+   "target": "yay kirişi testi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "cheesewiring",
+   "target": "telin kemiği kesip geçmesi (cheesewiring)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "blowout fracture",
+   "target": "blowout kırığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "traumatic optic neuropathy",
+   "target": "travmatik optik nöropati",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superior orbital fissure syndrome",
+   "target": "superior orbital fissür sendromu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "orbital apex syndrome",
+   "target": "orbita apeksi sendromu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hyphema",
+   "target": "hifema",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lateral canthotomy",
+   "target": "lateral kantotomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cantholysis",
+   "target": "kantoliz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "capsulopalpebral fascia",
+   "target": "kapsülopalpebral fasya",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Whitnall's tubercle",
+   "target": "Whitnall tüberkülü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "oculocardiac reflex",
+   "target": "okülokardiyak refleks",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "entropion",
+   "target": "entropiyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "carotid-cavernous sinus fistula",
+   "target": "karotiko-kavernöz sinüs fistülü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "check ligaments",
+   "target": "kısıtlayıcı ligamentler (check ligaments)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "trapdoor fracture",
+   "target": "trapdoor (kapan kapağı) kırığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "scleral show",
+   "target": "skleral görünürlük (scleral show)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "frontal sinus",
+   "target": "frontal sinüs",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "frontonasal duct",
+   "target": "frontonazal kanal",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cranialization",
+   "target": "kranializasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "obliteration",
+   "target": "obliterasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mucocele",
+   "target": "mukosel",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pericranial flap",
+   "target": "perikraniyal flep",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "panfacial fracture",
+   "target": "panfasiyal kırık",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "submental intubation",
+   "target": "submental entübasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "split calvarial bone graft",
+   "target": "split kalvarial kemik grefti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "ballistics",
+   "target": "balistik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "permanent cavity",
+   "target": "kalıcı kavite",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "temporary cavity",
+   "target": "geçici kavite",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "free flap",
+   "target": "serbest flep",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "skin paddle",
+   "target": "deri adası",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "vascular pedicle",
+   "target": "vasküler pedikül",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "perforator",
+   "target": "perforatör",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "venae comitantes",
+   "target": "eşlik eden venler (venae comitantes)",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "split-thickness skin graft",
+   "target": "kısmi kalınlıkta deri grefti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "full-thickness skin graft",
+   "target": "tam kalınlıkta deri grefti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anterolateral thigh flap",
+   "target": "anterolateral uyluk (ALT) flebi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep circumflex iliac artery",
+   "target": "derin sirkumfleks iliak arter",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "open-sky approach",
+   "target": "\"açık gökyüzü\" yaklaşımı",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "rifling",
+   "target": "yiv-set",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "growing skull fracture",
+   "target": "büyüyen kafatası kırığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "greenstick fracture",
+   "target": "yeşil ağaç (greenstick) kırığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mixed dentition",
+   "target": "karma dentisyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tooth bud",
+   "target": "diş tomurcuğu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transcaruncular approach",
+   "target": "transkarünküler yaklaşım",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "osteoradionecrosis",
+   "target": "osteoradyonekroz",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "syndrome of the trephined",
+   "target": "trepanasyon sendromu",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "decompressive craniectomy",
+   "target": "dekompresif kraniyektomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "transport distraction osteogenesis",
+   "target": "transport distraksiyon osteogenezi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "composite tissue allotransplantation",
+   "target": "kompozit doku allotransplantasyonu",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "radial forearm flap",
+   "target": "radial önkol flebi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "recipient vessel",
+   "target": "alıcı damar",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tissue expander",
+   "target": "doku genişletici",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "velopharyngeal insufficiency",
+   "target": "velofaringeal yetmezlik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tooth show",
+   "target": "diş görünürlüğü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cephalogram",
+   "target": "sefalogram",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "occlusal cant",
+   "target": "oklüzal kanting",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "white-eyed blowout fracture",
+   "target": "“beyaz gözlü” blowout kırığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "decompensation",
+   "target": "dekompanzasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dental compensation",
+   "target": "dental kompanzasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "overjet",
+   "target": "overjet",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "overbite",
+   "target": "overbite",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "advancement",
+   "target": "ilerletme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "setback",
+   "target": "geriye alma",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "leveling",
+   "target": "seviyeleme",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "retainer",
+   "target": "pekiştirme apareyi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "surgically assisted rapid palatal expansion",
+   "target": "cerrahi destekli hızlı palatal genişletme",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intraoral vertical ramus osteotomy",
+   "target": "intraoral vertikal ramus osteotomisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bilateral sagittal split osteotomy",
+   "target": "bilateral sagittal split osteotomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "interlabial gap",
+   "target": "interlabial aralık",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "labiomental fold",
+   "target": "labiomental kıvrım",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cervicomental angle",
+   "target": "servikomental açı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "genioplasty",
+   "target": "genioplasti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sliding genioplasty",
+   "target": "kaydırma genioplastisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "genial tubercle",
+   "target": "genial tüberkül",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "microgenia",
+   "target": "mikrogeni",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Pharaoh deformity",
+   "target": "Firavun deformitesi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "jumping genioplasty",
+   "target": "sıçratma genioplastisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "cephalometry",
+   "target": "sefalometri",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "cephalostat",
+   "target": "sefalostat",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "visual treatment objective",
+   "target": "görsel tedavi hedefi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "virtual surgical planning",
+   "target": "sanal cerrahi planlama",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "facebow",
+   "target": "yüz arkı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "semi-adjustable articulator",
+   "target": "yarı ayarlanabilir artikülatör",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "model surgery",
+   "target": "model cerrahisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "intermediate splint",
+   "target": "ara splint",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "final splint",
+   "target": "son splint",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "smile arc",
+   "target": "gülümseme arkı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "buccal corridor",
+   "target": "bukkal koridor",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "autorotation",
+   "target": "otorotasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "soft-tissue envelope",
+   "target": "yumuşak doku örtüsü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anthropometry",
+   "target": "antropometri",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pitch, yaw, roll",
+   "target": "yunuslama, sapma, yuvarlanma (pitch, yaw, roll)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "bite wafer",
+   "target": "ısırma plakası",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "LeFort I osteotomy",
+   "target": "LeFort I osteotomisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "downfracture",
+   "target": "aşağı kırma (downfracture)",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "osteotome",
+   "target": "osteotom",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "descending palatine artery",
+   "target": "desendan palatin arter",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inferior turbinate",
+   "target": "alt konka",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "anterior nasal spine",
+   "target": "anterior nazal spina",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inverted-L osteotomy",
+   "target": "ters L osteotomisi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "subapical osteotomy",
+   "target": "subapikal osteotomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bad split",
+   "target": "istenmeyen kırık",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "sigmoid notch",
+   "target": "sigmoid çentik",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "forceps (dental)",
+   "target": "davye",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "elevator (dental)",
+   "target": "elevatör",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "impacted tooth",
+   "target": "gömülü diş",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "dry socket",
+   "target": "kuru soket",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "envelope flap",
+   "target": "zarf flep",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "oroantral fistula",
+   "target": "oroantral fistül",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neurapraxia",
+   "target": "nöropraksi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "axonotmesis",
+   "target": "aksonotmezis",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neurotmesis",
+   "target": "nörotmezis",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "impression",
+   "target": "ölçü",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "alginate",
+   "target": "aljinat",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "impression tray",
+   "target": "ölçü kaşığı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "stone cast",
+   "target": "alçı model",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "articulator",
+   "target": "artikülatör",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "bite registration",
+   "target": "kapanış kaydı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "setting time",
+   "target": "priz süresi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "undercut",
+   "target": "andırkat",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Gunning splint",
+   "target": "Gunning splinti",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "latency period",
+   "target": "latent dönem",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "consolidation",
+   "target": "konsolidasyon",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "distractor",
+   "target": "distraktör",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "micrognathia",
+   "target": "mikrognati",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "Pierre Robin sequence",
+   "target": "Pierre Robin sekansı",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "hemifacial microsomia",
+   "target": "hemifasiyal mikrozomi",
+   "category": "medical",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "regenerate",
+   "target": "rejenerat",
+   "category": "medical",
+   "aliases": [],
+   "notes": "uncertain"
+  }
+ ]
+}

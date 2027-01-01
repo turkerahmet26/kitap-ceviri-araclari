@@ -1,0 +1,418 @@
+{
+ "book": "Endoscopic Deep Plane Facelift (Kul, 2026)",
+ "terms": [
+  {
+   "source": "facelift",
+   "target": "yüz germe",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep plane facelift",
+   "target": "derin plan yüz germe",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "midface lift",
+   "target": "orta yüz germe",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "brow lift",
+   "target": "kaş kaldırma",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "temporal lift",
+   "target": "temporal germe",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "neck lift",
+   "target": "boyun germe",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pinch blepharoplasty",
+   "target": "pinch blefaroplasti",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "retaining ligament",
+   "target": "tutucu ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superior temporal septum",
+   "target": "superior temporal septum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "inferior temporal septum",
+   "target": "inferior temporal septum",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "temporal ligamentous adhesion",
+   "target": "temporal ligamentöz adezyon",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lateral orbital thickening",
+   "target": "lateral orbital kalınlaşma",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "orbicularis retaining ligament",
+   "target": "orbikularis tutucu ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "zygomaticocutaneous ligament",
+   "target": "zigomatikokutanöz ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "main zygomatic ligament",
+   "target": "ana zigomatik ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "upper masseteric ligament",
+   "target": "üst masseterik ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial canthal ligament",
+   "target": "yüzeyel kantal ligament",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tear trough ligament",
+   "target": "gözyaşı oluğu ligamenti",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tear trough",
+   "target": "gözyaşı oluğu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "midcheek groove",
+   "target": "orta yanak oluğu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "palpebromalar groove",
+   "target": "palpebromalar oluk",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "marionette line",
+   "target": "marionet çizgisi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "malar mound",
+   "target": "malar kabarıklık",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "malar fat pad",
+   "target": "malar yağ yastığı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "buccal fat pad",
+   "target": "bukkal yağ yastığı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "fat compartment",
+   "target": "yağ kompartmanı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "suborbicularis oculi fat",
+   "target": "suborbikularis okuli yağı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "superficial temporal fascia",
+   "target": "yüzeyel temporal fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "innominate fascia",
+   "target": "innominat fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "deep temporal fascia",
+   "target": "derin temporal fasya",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "sentinel vein",
+   "target": "sentinel ven",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "preseptal space",
+   "target": "preseptal boşluk",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "prezygomatic space",
+   "target": "prezigomatik boşluk",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "middle premasseteric space",
+   "target": "orta premasseterik boşluk",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lower premasseteric space",
+   "target": "alt premasseterik boşluk",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "facial space",
+   "target": "yüz boşluğu",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "lid–cheek junction",
+   "target": "göz kapağı–yanak bileşkesi",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "mimetic muscle",
+   "target": "mimik kas",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "gliding plane",
+   "target": "kayma planı",
+   "category": "anatomy",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "composite unit",
+   "target": "kompozit ünite",
+   "category": "concept",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "release",
+   "target": "serbestleştirme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "suspension",
+   "target": "askı/askılama",
+   "category": "procedure",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "redraping",
+   "target": "yeniden serme",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "canthal tilt",
+   "target": "kantal tilt",
+   "category": "concept",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "pseudocanthal tilt",
+   "target": "psödokantal tilt",
+   "category": "concept",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "hooding",
+   "target": "kapüşonlaşma",
+   "category": "finding",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "crowding",
+   "target": "doku yığılması",
+   "category": "finding",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "jowl",
+   "target": "çene kenarı sarkması (jowl)",
+   "category": "finding",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "lateral sweep",
+   "target": "lateral süpürülme",
+   "category": "finding",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "dimpling",
+   "target": "çukurlaşma",
+   "category": "finding",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "hemostatic net",
+   "target": "hemostatik ağ",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "fisherman's suture",
+   "target": "balıkçı sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "cable suture",
+   "target": "kablo sütürü",
+   "category": "procedure",
+   "aliases": [],
+   "notes": "uncertain"
+  },
+  {
+   "source": "neuropraxia",
+   "target": "nöropraksi",
+   "category": "disease",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "tumescent solution",
+   "target": "tümesan solüsyon",
+   "category": "drug",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "conscious sedation",
+   "target": "bilinçli sedasyon",
+   "category": "anesthesia",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "landmark",
+   "target": "işaret noktası",
+   "category": "concept",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "preoperative",
+   "target": "ameliyat öncesi",
+   "category": "general",
+   "aliases": [],
+   "notes": ""
+  },
+  {
+   "source": "postoperative",
+   "target": "ameliyat sonrası",
+   "category": "general",
+   "aliases": [],
+   "notes": ""
+  }
+ ]
+}
