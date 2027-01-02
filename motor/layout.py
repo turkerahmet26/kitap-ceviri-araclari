@@ -193,8 +193,7 @@ def split_share(text, segs, shift=None):
             acc += letters[i]; i += 1
         parts.append(' '.join(words[start:i])); start = i
     parts.append(' '.join(words[start:]))
-    if shift:                       # hand correction: move n words of part k back into part k-1
-        k, n = shift                # n < 0: move the last -n words of part k-1 forward into part k
+    for k, n in (shift if shift and isinstance(shift[0], list) else [shift] if shift else []):   # hand correction(s): move n words of part k back into part k-1; n < 0: move the last -n words of part k-1 forward into part k
         if n < 0:
             w_ = parts[k - 1].split(' '); parts[k] = ' '.join(w_[n:]) + ' ' + parts[k]; parts[k - 1] = ' '.join(w_[:n])
         else:
