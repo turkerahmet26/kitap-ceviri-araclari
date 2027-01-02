@@ -12,7 +12,7 @@
  "roles": [
   {"role": "tab", "top_max": 40, "text": ["SECTION", "CHAPTER"]},
   {"role": "runhead", "top_max": 40, "font": ["Condensed"], "size": [9.8, 10.2], "not_text": ["•"]},
-  {"role": "runhead", "top_max": 40, "font": ["Condensed"], "not_font": ["Bold"], "size": [7.8, 8.2], "not_text": ["•"]},
+  {"role": "runhead", "top_max": 40, "font": ["Condensed"], "not_font": ["Bold"], "size": [7.8, 8.6], "not_text": ["•"]},
   {"role": "keep", "top_max": 40},
   {"role": "keep", "font": ["STIX"], "size": [10.8, 99]},
   {"role": "keep", "size": [40, 999]},
